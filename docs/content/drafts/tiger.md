@@ -14,7 +14,9 @@
 | `tools` | [ e.g. Airbrush, Brushes, Putty ] |
 | `tags` | hobby, making |
 | `cover` | old: `Tiger-1.JPG` → `images/projects/tiger/cover.webp` |
+| `coverAlt` | [ ... ] |
 | `hero` | same as cover [ or pick another ] |
+| `heroAlt` | [ ... ] |
 | `featured` | [true / false] |
 | `hobby` | true |
 | `sketch` | |
@@ -31,18 +33,18 @@ I fitted an orange LED in the muzzle with the end goal of a diorama showing the 
 
 <!-- Order = the old lightbox order. "resize" = needs shrinking before it goes on the site. -->
 
-| # | Image path | Caption |
-| --- | --- | --- |
-| 1 | old: `Tiger-1.JPG` (0.3 MB, 2448×2448, resize) → `images/projects/tiger/01.webp` | [ ... ] |
-| 2 | old: `Tiger-2.JPG` (0.3 MB, 2448×2448, resize) → `images/projects/tiger/02.webp` | [ ... ] |
-| 3 | old: `Tiger-3.JPG` (0.3 MB, 2448×2448, resize) → `images/projects/tiger/03.webp` | [ ... ] |
-| 4 | old: `Tiger-4.JPG` (0.2 MB, 2448×2448, resize) → `images/projects/tiger/04.webp` | [ ... ] |
-| 5 | old: `Tiger-9.JPG` (3.0 MB, 4032×3024, resize) → `images/projects/tiger/05.webp` | [ ... ] |
-| 6 | old: `Tiger-6.JPG` (2.8 MB, 4032×3024, resize) → `images/projects/tiger/06.webp` | [ ... ] |
-| 7 | old: `Tiger-7.JPG` (0.4 MB, 2448×2448, resize) → `images/projects/tiger/07.webp` | [ ... ] |
-| 8 | old: `Tiger-8.JPG` (0.3 MB, 3264×2448, resize) → `images/projects/tiger/08.webp` | [ ... ] |
-| 9 | old: `Tiger-5.JPG` (3.6 MB, 4032×3024, resize) → `images/projects/tiger/09.webp` | [ ... ] |
-| 10 | old: `Tiger-10.JPG` (2.5 MB, 4032×3024, resize) → `images/projects/tiger/10.webp` | [ ... ] |
+| # | Image path | Caption | Alt text (optional, falls back to the caption) |
+| --- | --- | --- | --- |
+| 1 | old: `Tiger-1.JPG` (0.3 MB, 2448×2448, resize) → `images/projects/tiger/01.webp` | [ ... ] | [ ... ] |
+| 2 | old: `Tiger-2.JPG` (0.3 MB, 2448×2448, resize) → `images/projects/tiger/02.webp` | [ ... ] | [ ... ] |
+| 3 | old: `Tiger-3.JPG` (0.3 MB, 2448×2448, resize) → `images/projects/tiger/03.webp` | [ ... ] | [ ... ] |
+| 4 | old: `Tiger-4.JPG` (0.2 MB, 2448×2448, resize) → `images/projects/tiger/04.webp` | [ ... ] | [ ... ] |
+| 5 | old: `Tiger-9.JPG` (3.0 MB, 4032×3024, resize) → `images/projects/tiger/05.webp` | [ ... ] | [ ... ] |
+| 6 | old: `Tiger-6.JPG` (2.8 MB, 4032×3024, resize) → `images/projects/tiger/06.webp` | [ ... ] | [ ... ] |
+| 7 | old: `Tiger-7.JPG` (0.4 MB, 2448×2448, resize) → `images/projects/tiger/07.webp` | [ ... ] | [ ... ] |
+| 8 | old: `Tiger-8.JPG` (0.3 MB, 3264×2448, resize) → `images/projects/tiger/08.webp` | [ ... ] | [ ... ] |
+| 9 | old: `Tiger-5.JPG` (3.6 MB, 4032×3024, resize) → `images/projects/tiger/09.webp` | [ ... ] | [ ... ] |
+| 10 | old: `Tiger-10.JPG` (2.5 MB, 4032×3024, resize) → `images/projects/tiger/10.webp` | [ ... ] | [ ... ] |
 
 ## `outcome`
 

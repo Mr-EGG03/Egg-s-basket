@@ -5,6 +5,7 @@
 ## `portrait`
 
 - **Image path:** [ images/me.webp ]
+- **`portraitAlt`:** [ ... ]
 
 ## `bio`
 
@@ -44,6 +45,8 @@ Replace `cv/CV.pdf` with your CV and keep the name. **Ready?** [ yes / no ]
 | `title` | [ ... ] |
 | `text` | [ ... ] |
 | `before` | [ image path ] |
+| `beforeAlt` | [ ... ] |
 | `after` | [ image path ] |
+| `afterAlt` | [ ... ] |
 
 The hobby cards under the slider come from projects with `hobby: true`, so there's nothing else to fill in here.

@@ -14,7 +14,9 @@
 | `tools` | [ e.g. Airbrush, Brushes, Putty ] |
 | `tags` | hobby, making |
 | `cover` | old: `Churchill-1.jpg` → `images/projects/churchill/cover.webp` |
+| `coverAlt` | [ ... ] |
 | `hero` | same as cover [ or pick another ] |
+| `heroAlt` | [ ... ] |
 | `featured` | [true / false] |
 | `hobby` | true |
 | `sketch` | |
@@ -31,13 +33,13 @@ I used putty to give the cast parts a rough finish that separates them from the 
 
 <!-- Order = the old lightbox order. "resize" = needs shrinking before it goes on the site. -->
 
-| # | Image path | Caption |
-| --- | --- | --- |
-| 1 | old: `Churchill-1.jpg` (1.8 MB, 4032×3024, resize) → `images/projects/churchill/01.webp` | [ ... ] |
-| 2 | old: `Churchill-4.jpg` (0.1 MB, 768×1024) → `images/projects/churchill/02.webp` | [ ... ] |
-| 3 | old: `Churchill-3.jpg` (0.1 MB, 1024×768) → `images/projects/churchill/03.webp` | [ ... ] |
-| 4 | old: `Churchill-2.jpg` (0.1 MB, 1024×768) → `images/projects/churchill/04.webp` | [ ... ] |
-| 5 | old: `Churchill-SweetSue.jpg` (2.4 MB, 3840×2160, resize) → `images/projects/churchill/05.webp` | [ ... ] |
+| # | Image path | Caption | Alt text (optional, falls back to the caption) |
+| --- | --- | --- | --- |
+| 1 | old: `Churchill-1.jpg` (1.8 MB, 4032×3024, resize) → `images/projects/churchill/01.webp` | [ ... ] | [ ... ] |
+| 2 | old: `Churchill-4.jpg` (0.1 MB, 768×1024) → `images/projects/churchill/02.webp` | [ ... ] | [ ... ] |
+| 3 | old: `Churchill-3.jpg` (0.1 MB, 1024×768) → `images/projects/churchill/03.webp` | [ ... ] | [ ... ] |
+| 4 | old: `Churchill-2.jpg` (0.1 MB, 1024×768) → `images/projects/churchill/04.webp` | [ ... ] | [ ... ] |
+| 5 | old: `Churchill-SweetSue.jpg` (2.4 MB, 3840×2160, resize) → `images/projects/churchill/05.webp` | [ ... ] | [ ... ] |
 
 ## `outcome`
 

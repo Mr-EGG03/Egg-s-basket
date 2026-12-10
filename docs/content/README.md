@@ -25,6 +25,7 @@ This folder is where you **write** content before it goes on the site. Nothing i
 - **Lead with what you did**, not what the thing is. "I scratch-built the internal frame" beats "This is a Hurricane".
 - **Short paragraphs.** 2 to 4 sentences each. Recruiters skim.
 - **Every image gets a caption** that says what step it shows or what decision you made.
+- **Alt text** (`coverAlt`, `heroAlt`, `portraitAlt`...) describes the picture for someone who can't see it: "Hurricane model with the wing skin removed, showing the wooden ribs". A process image without alt text uses its caption.
 
 ## Images
 

@@ -20,7 +20,9 @@ Two sizes:
 | `tools` | [ ... ] | list, e.g. `Figma, Arduino, Cardboard` |
 | `tags` | [ ... ] | Gallery filters, e.g. `interaction, making, code, hobby` |
 | `cover` | [ images/projects/<id>/cover.webp ] | card image in the Gallery |
+| `coverAlt` | [ ... ] | describe the cover photo for someone who can't see it |
 | `hero` | [ ... ] | big image at the top of the project window (can be the same as cover) |
+| `heroAlt` | [ ... ] | |
 | `featured` | [true / false] | true = on the Home page (pick 3 in total) |
 | `hobby` | [true / false] | true = also in the hobby part of About |
 | `sketch` | [ ... ] | optional: id of a related sketch from sketches.js |
@@ -41,11 +43,11 @@ Two sizes:
 
 <!-- Process images, each with a caption that says what step or decision it shows. -->
 
-| # | Image path | Caption |
-| --- | --- | --- |
-| 1 | [ images/projects/<id>/01.webp ] | [ ... ] |
-| 2 | [ images/projects/<id>/02.webp ] | [ ... ] |
-| 3 | [ images/projects/<id>/03.webp ] | [ ... ] |
+| # | Image path | Caption | Alt text (optional, falls back to the caption) |
+| --- | --- | --- | --- |
+| 1 | [ images/projects/<id>/01.webp ] | [ ... ] | [ ... ] |
+| 2 | [ images/projects/<id>/02.webp ] | [ ... ] | [ ... ] |
+| 3 | [ images/projects/<id>/03.webp ] | [ ... ] | [ ... ] |
 
 ## `outcome`
 

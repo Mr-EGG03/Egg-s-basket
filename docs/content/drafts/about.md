@@ -5,6 +5,7 @@
 ## `portrait`
 
 - **Image path:** old `Me1.png` (alternatives `Me2.png`, `Me3.png`) → `images/me.webp`, or [ a new photo ]
+- **`portraitAlt`:** [ ... ]
 
 ## `bio`
 
@@ -41,6 +42,8 @@ Replace `cv/CV.pdf` with your CV. **Ready?** [ no ]
 | `title` | Beginning and end |
 | `text` | Drag the line to compare the early shading with the finished look of this Space Marine, painted in Space Wolves colours. |
 | `before` | old `SM-before.JPG` (0.7 MB, resize) → `images/hobby/before.webp` |
+| `beforeAlt` | [ ... ] |
 | `after` | old `SM-After2.JPG` (0.8 MB, resize) → `images/hobby/after.webp` |
+| `afterAlt` | [ ... ] |
 
 Unused old photos that could become a hobby project later: `community-T1.JPG` (sharing the hobby at Warhammer stores), `Me&Dad.jpg`, `Me&Dad-Minis.jpg`, `MeHobby.jpg`.

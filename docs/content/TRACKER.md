@@ -39,11 +39,11 @@ These are the ones recruiters read closest. Add a row for each.
 
 ## Hobby projects (from the old A3 site)
 
-Text is pre-filled from the old site. Every one still needs **year, tools, image captions and `learned`**.
+Text is pre-filled from the old site. Every one still needs **year, tools, image captions, alt text and `learned`**.
 
 | Project | Draft | Photos | Need resizing | Status | What's missing |
 | --- | --- | --- | --- | --- | --- |
-| T-62 | [t-62.md](drafts/t-62.md) | 6 | 6 | ✏️📷 | year, tools, captions, learned |
+| T-62 | [t-62.md](drafts/t-62.md) | 6 | 6 | ✏️📷 | year, tools, captions, alt text, learned |
 | Ork Kommandos | [ork-kommandos.md](drafts/ork-kommandos.md) | 12 | 12 | ✏️📷 | same + finished? pick ~6 best photos |
 | Death Korps of Krieg | [krieg.md](drafts/krieg.md) | 5 | 5 | ✏️📷 | same + finished? |
 | Hawker Hurricane | [hurricane.md](drafts/hurricane.md) | 8 | 1 | ✏️ | same + outcome |

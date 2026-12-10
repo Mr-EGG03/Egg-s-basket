@@ -14,7 +14,9 @@
 | `tools` | [ e.g. Airbrush, Brushes, Putty ] |
 | `tags` | hobby, making |
 | `cover` | old: `HY-1.jpg` → `images/projects/hernkyn-yaegirs/cover.webp` |
+| `coverAlt` | [ ... ] |
 | `hero` | same as cover [ or pick another ] |
+| `heroAlt` | [ ... ] |
 | `featured` | [true / false] |
 | `hobby` | true |
 | `sketch` | |
@@ -31,14 +33,14 @@ After matching the box art I pushed further by painting light glowing from each 
 
 <!-- Order = the old lightbox order. "resize" = needs shrinking before it goes on the site. -->
 
-| # | Image path | Caption |
-| --- | --- | --- |
-| 1 | old: `HY-1.jpg` (1.5 MB, 4032×3024, resize) → `images/projects/hernkyn-yaegirs/01.webp` | [ ... ] |
-| 2 | old: `HY-4.JPG` (3.3 MB, 4032×3024, resize) → `images/projects/hernkyn-yaegirs/02.webp` | [ ... ] |
-| 3 | old: `HY-2.jpg` (1.3 MB, 4032×3024, resize) → `images/projects/hernkyn-yaegirs/03.webp` | [ ... ] |
-| 4 | old: `HY-6.JPG` (2.8 MB, 4032×3024, resize) → `images/projects/hernkyn-yaegirs/04.webp` | [ ... ] |
-| 5 | old: `HY-3.JPG` (1.0 MB, 2020×3021, resize) → `images/projects/hernkyn-yaegirs/05.webp` | [ ... ] |
-| 6 | old: `HY-5.JPG` (1.0 MB, 2032×3021, resize) → `images/projects/hernkyn-yaegirs/06.webp` | [ ... ] |
+| # | Image path | Caption | Alt text (optional, falls back to the caption) |
+| --- | --- | --- | --- |
+| 1 | old: `HY-1.jpg` (1.5 MB, 4032×3024, resize) → `images/projects/hernkyn-yaegirs/01.webp` | [ ... ] | [ ... ] |
+| 2 | old: `HY-4.JPG` (3.3 MB, 4032×3024, resize) → `images/projects/hernkyn-yaegirs/02.webp` | [ ... ] | [ ... ] |
+| 3 | old: `HY-2.jpg` (1.3 MB, 4032×3024, resize) → `images/projects/hernkyn-yaegirs/03.webp` | [ ... ] | [ ... ] |
+| 4 | old: `HY-6.JPG` (2.8 MB, 4032×3024, resize) → `images/projects/hernkyn-yaegirs/04.webp` | [ ... ] | [ ... ] |
+| 5 | old: `HY-3.JPG` (1.0 MB, 2020×3021, resize) → `images/projects/hernkyn-yaegirs/05.webp` | [ ... ] | [ ... ] |
+| 6 | old: `HY-5.JPG` (1.0 MB, 2032×3021, resize) → `images/projects/hernkyn-yaegirs/06.webp` | [ ... ] | [ ... ] |
 
 ## `outcome`
 
