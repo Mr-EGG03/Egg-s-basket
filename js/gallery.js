@@ -45,7 +45,9 @@ function fill(project) {
       li.textContent = item;
       meta.appendChild(li);
     });
-  document.getElementById("w-hero").src = project.hero || project.cover;
+  const hero = document.getElementById("w-hero");
+  hero.src = project.hero || project.cover;
+  hero.alt = project.heroAlt || project.coverAlt || "";
   setText("w-brief", project.brief);
   setText("w-process", project.process);
   setText("w-outcome", project.outcome);
@@ -55,11 +57,11 @@ function fill(project) {
   images.innerHTML = "";
   (project.images || [])
     .filter(([src]) => src)
-    .forEach(([src, caption]) => {
+    .forEach(([src, caption, alt]) => {
       const figure = document.createElement("figure");
       const img = document.createElement("img");
       img.src = src;
-      img.alt = caption || "";
+      img.alt = alt || caption || "";
       img.loading = "lazy";
       const cap = document.createElement("figcaption");
       cap.textContent = caption || "";

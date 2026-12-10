@@ -4,8 +4,12 @@ const frame = document.getElementById("ba-frame");
 const afterBox = document.getElementById("ba-after");
 const line = document.getElementById("ba-line");
 
-document.getElementById("ba-before").src = beforeAfter.before;
-document.getElementById("ba-after-img").src = beforeAfter.after;
+const beforeImg = document.getElementById("ba-before");
+beforeImg.src = beforeAfter.before;
+beforeImg.alt = beforeAfter.beforeAlt || "Before";
+const afterImg = document.getElementById("ba-after-img");
+afterImg.src = beforeAfter.after;
+afterImg.alt = beforeAfter.afterAlt || "After";
 setText("ba-title", beforeAfter.title);
 setText("ba-text", beforeAfter.text);
 

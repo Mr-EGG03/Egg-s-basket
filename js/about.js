@@ -1,6 +1,8 @@
 // about.js: fills the About page from content/about.js and content/projects.js
 
-document.getElementById("portrait").src = about.portrait;
+const portrait = document.getElementById("portrait");
+portrait.src = about.portrait;
+portrait.alt = about.portraitAlt || "";
 setText("bio", about.bio);
 document.getElementById("cv").href = about.cv;
 

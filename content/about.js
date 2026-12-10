@@ -5,6 +5,7 @@
 
 const about = {
   portrait: "images/projects/example/cover.svg", // e.g. "images/me.webp"
+  portraitAlt: "Portrait of Ethan", // describe the photo
   bio: `Write a few lines about what you design, how you work,
 and what you're looking for next.`,
   cv: "cv/CV.pdf", // replace the file, keep the name
@@ -29,5 +30,7 @@ const beforeAfter = {
   title: "Before & after",
   text: "Drag the line to compare the first shading with the finished model.",
   before: "images/projects/example/before.svg",
+  beforeAlt: "Before: the model with its first shading", // describe each photo
   after: "images/projects/example/after.svg",
+  afterAlt: "After: the finished model",
 };

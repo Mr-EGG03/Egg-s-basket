@@ -9,7 +9,7 @@ function makeCard(project, { href, onClick } = {}) {
 
   const img = document.createElement("img");
   img.src = project.cover;
-  img.alt = "";
+  img.alt = project.coverAlt || "";
   img.loading = "lazy";
   card.appendChild(img);
 
