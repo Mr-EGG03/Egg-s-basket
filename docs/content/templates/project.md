@@ -1,76 +1,60 @@
 # Project: [title]
 
 <!--
-Copy this file into drafts/ and fill it in.
+Copy into drafts/ and fill in. Each heading in `code` is the exact field name in content/projects.js,
+so when you're done you copy each answer into the matching field there.
 Two sizes:
-  - CASE STUDY (uni / your strongest work): fill in everything.
-  - SNAPSHOT (hobby / small pieces): fill in the BASICS + Brief + Process + images. Skip the rest.
+  - CASE STUDY (uni / strongest work): fill in everything.
+  - SNAPSHOT (hobby / small pieces): basics, brief, process and images are enough.
 -->
 
 ## Basics
 
 | Field | Value | Notes |
 | --- | --- | --- |
-| id | [ ... ] | short, lowercase, no spaces: `hurricane`, `itsocks` |
-| title | [ ... ] | |
-| year | [ ... ] | e.g. `2025` or `2024–25` |
-| context | [ ... ] | `Uni: <course code / name>`, `Personal`, `Team project` |
-| role | [ ... ] | what YOU did: `Solo`, `Research + prototyping lead` |
-| tools | [ ... ] | comma list: `Figma, p5.js, laser cutter, airbrush` |
-| tags | [ ... ] | from: `interaction`, `ux`, `making`, `prototyping`, `code`, `hobby` (add new ones if needed) |
-| featured | [yes / no] | yes = one of the 3 on the Home page |
-| hobby | [yes / no] | yes = also shows in the hobby section on About |
-| size | [case study / snapshot] | |
+| `id` | [ ... ] | short, lowercase, no spaces: `hurricane`. Also the image folder name: `images/projects/<id>/` |
+| `title` | [ ... ] | |
+| `year` | [ ... ] | e.g. `2025` |
+| `context` | [ ... ] | e.g. `Course: Interaction Design 2` or `Personal` |
+| `role` | [ ... ] | what YOU did: `Solo`, `Team of 4, prototyping lead` |
+| `tools` | [ ... ] | list, e.g. `Figma, Arduino, Cardboard` |
+| `tags` | [ ... ] | Gallery filters, e.g. `interaction, making, code, hobby` |
+| `cover` | [ images/projects/<id>/cover.webp ] | card image in the Gallery |
+| `hero` | [ ... ] | big image at the top of the project window (can be the same as cover) |
+| `featured` | [true / false] | true = on the Home page (pick 3 in total) |
+| `hobby` | [true / false] | true = also in the hobby part of About |
+| `sketch` | [ ... ] | optional: id of a related sketch from sketches.js |
 
-## Card (gallery)
+## `brief`
 
-- **Cover image:** `[ images/projects/<id>/cover.webp ]`
-- **Cover alt text:** [ ... ]
-- **One-line summary** (max ~15 words, shown under the title): [ ... ]
-
-## Hero image (top of the project window)
-
-- **File:** `[ ... ]`
-- **Alt text:** [ ... ]
-
-## Brief
-
-<!-- What was the problem or goal? Who was it for? Any constraints (time, budget, materials)? 2–4 sentences. -->
+<!-- What was the problem or goal? Who was it for? Constraints (time, budget, materials)? 2–4 sentences. -->
 
 [ ... ]
 
-## Process
+## `process`
 
 <!-- How did you get there? Research, sketches, iterations, tests, what changed and why. 1–3 short paragraphs. -->
 
 [ ... ]
 
-### Process images
+## `images`
 
-| # | File | Caption (what step / decision it shows) | Alt text |
-| --- | --- | --- | --- |
-| 1 | `[ 01.webp ]` | [ ... ] | [ ... ] |
-| 2 | `[ 02.webp ]` | [ ... ] | [ ... ] |
-| 3 | `[ 03.webp ]` | [ ... ] | [ ... ] |
+<!-- Process images, each with a caption that says what step or decision it shows. -->
 
-## Outcome
+| # | Image path | Caption |
+| --- | --- | --- |
+| 1 | [ images/projects/<id>/01.webp ] | [ ... ] |
+| 2 | [ images/projects/<id>/02.webp ] | [ ... ] |
+| 3 | [ images/projects/<id>/03.webp ] | [ ... ] |
 
-<!-- What did you end up with? Any result: grade, feedback, user test, exhibition, still in progress? -->
+## `outcome`
+
+<!-- What did you end up with? Grade, feedback, user test, exhibition, or still in progress? -->
 
 [ ... ]
 
-## What I learned
+## `learned`
 
-<!-- 1–3 points. What would you do differently, what skill grew? -->
+<!-- What would you do differently, what skill grew? 1–3 sentences. -->
 
-- [ ... ]
-
-## Skills shown
-
-<!-- 3–5 short phrases a recruiter can scan: "Scratch building", "User testing" -->
-
-- [ ... ]
-
-## Links (optional)
-
-- [ Figma / GitHub / video / Code scape sketch ]
+[ ... ]

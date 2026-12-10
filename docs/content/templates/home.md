@@ -1,30 +1,19 @@
 # Home page
 
-## Intro graphic
+<!-- Field names match `home` in content/home.js. -->
 
-- **File:** `[ ... ]` (the big graphic that shrinks into the logo)
-- **Alt text:** [ ... ]
+| Field | Value | Notes |
+| --- | --- | --- |
+| `tagline` | [ ... ] | short line under the big logo |
+| `intro` | [ ... ] | one sentence: who you are and what you're looking for |
+| `teaserSketch` | [ ... ] | id of the sketch to show live on Home, or leave empty to hide |
 
-## Short intro
+## `introText`
 
-<!-- 2–3 sentences. Who, what you study, what internship and when. -->
+<!-- A few lines more. Keep it short; the About page has the rest. -->
 
 [ ... ]
 
-## Featured projects (3)
+## Featured projects
 
-<!-- Use project ids. Pick your strongest: ideally at least 1 uni case study. -->
-
-1. [ id ]
-2. [ id ]
-3. [ id ]
-
-## Code teaser
-
-- **Sketch id:** [ ... ]
-- **Teaser line:** [ e.g. "Have a go: some of my projects you can play with" ]
-
-## Buttons
-
-- [ View projects ] → gallery
-- [ Download CV ] → cv/...
+Not set here: put `featured: true` on 3 projects in content/projects.js. Your picks: [ id ], [ id ], [ id ]

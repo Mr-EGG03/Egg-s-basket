@@ -1,49 +1,49 @@
 # About page
 
-## Portrait
+<!-- Field names match `about` and `beforeAfter` in content/about.js. -->
 
-- **File:** `[ images/about/portrait.webp ]`
-- **Alt text:** [ ... ]
+## `portrait`
 
-## Heading
+- **Image path:** [ images/me.webp ]
 
-[ e.g. "Hi, I'm Ethan" ]
+## `bio`
 
-## Bio
-
-<!-- 2 short paragraphs. 1) Who you are, what you study, what internship you want and when. 2) How you work / what drives you (making by hand → design). -->
+<!-- A few lines: what you design, how you work, what you're looking for next (internship, when, where). -->
 
 [ ... ]
 
-[ ... ]
+## `cv`
 
-## CV
+Replace `cv/CV.pdf` with your CV and keep the name. **Ready?** [ yes / no ]
 
-- **File:** `cv/[ Ethan-Geldenhuys-CV.pdf ]`
-- **Last updated:** [ ... ]
+## `skills`
 
-## Skills
+<!-- One box per group. Tools go here too (e.g. a "Code" or "Software" group). Rename or add groups as you like. -->
 
-<!-- 5–8 things you can DO: "Prototyping", "User research", "Scratch building" -->
-
-- [ ... ]
-
-## Tools
-
-<!-- Software and hardware: "Figma", "HTML/CSS/JS", "p5.js", "Airbrush", "Laser cutter" -->
-
-- [ ... ]
-
-## Contact
-
-| Link | URL / address |
+| `group` | `items` |
 | --- | --- |
-| Email | [ ... ] |
+| Design | [ ... ] |
+| Prototyping | [ ... ] |
+| Code | HTML, CSS, JavaScript, [ ... ] |
+| Making | [ ... ] |
+
+## `contact`
+
+| `label` | `link` |
+| --- | --- |
+| Email | [ mailto:... ] |
 | LinkedIn | [ ... ] |
-| Instagram (project account) | [ ... ] |
-| GitHub | [ ... ] |
-| Other | [ ... ] |
+| Instagram | [ ... ] |
 
-## The wall
+## `beforeAfter` (hobby section slider)
 
-- **Text on the wall** (the hint to keep scrolling): [ e.g. "Keep scrolling to break through to the hobby stuff" ]
+<!-- Two photos from the same angle. -->
+
+| Field | Value |
+| --- | --- |
+| `title` | [ ... ] |
+| `text` | [ ... ] |
+| `before` | [ image path ] |
+| `after` | [ image path ] |
+
+The hobby cards under the slider come from projects with `hobby: true`, so there's nothing else to fill in here.
