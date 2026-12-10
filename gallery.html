@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | EGG carton</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/colours-fonts.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="./index.html">[EGG carton]</a>
+      <nav aria-label="Pages">
+        <ul>
+          <li class="home"><a href="./index.html">Home</a></li>
+          <li class="about"><a href="./about.html">About</a></li>
+          <li class="gallery"><a href="./gallery.html" aria-current="page">Gallery</a></li>
+          <li class="code"><a href="./codescape.html">Code scape</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="page-intro">
+        <h2>Gallery</h2>
+        <p>Every project in the carton. Click one to open it.</p>
+        <!-- one button per tag used in content/projects.js -->
+        <div class="filters" id="filters" role="group" aria-label="Filter by tag"></div>
+      </section>
+
+      <div class="card-grid" id="gallery-grid"></div>
+    </main>
+
+    <!-- the project window: filled by js/gallery.js -->
+    <div class="window-backdrop" id="backdrop">
+      <button class="btn pop step" id="w-prev" type="button" aria-label="Previous project">&larr;</button>
+      <article class="window pop" id="window" role="dialog" aria-modal="true" aria-labelledby="w-title">
+        <button class="btn pop window-close" id="w-close" type="button" aria-label="Close">&times;</button>
+        <h2 id="w-title"></h2>
+        <ul class="meta" id="w-meta"></ul>
+        <img class="hero-img" id="w-hero" alt="" />
+
+        <div class="bpo">
+          <div><h3>Brief</h3><p id="w-brief"></p></div>
+          <div><h3>Process</h3><p id="w-process"></p></div>
+          <div><h3>Outcome</h3><p id="w-outcome"></p></div>
+        </div>
+
+        <h3>Process images</h3>
+        <div class="process-images" id="w-images"></div>
+
+        <h3>What I learned</h3>
+        <p class="learned" id="w-learned"></p>
+
+        <a class="btn pop sketch-link" id="w-sketch" hidden>Try it on Code scape &rarr;</a>
+      </article>
+      <button class="btn pop step" id="w-next" type="button" aria-label="Next project">&rarr;</button>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 EGG carton &middot; Interaction design portfolio</span>
+      <a href="./about.html#contact">Contact &amp; CV</a>
+    </footer>
+    <script src="content/projects.js"></script>
+    <script src="content/sketches.js"></script>
+    <script src="js/cards.js"></script>
+    <script src="js/gallery.js"></script>
+  </body>
+</html>

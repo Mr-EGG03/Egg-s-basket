@@ -1,0 +1,112 @@
+/* base.css: page basics, text, buttons and the cartoon 3D boxes */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body1);
+  font-size: 16px;
+  color: var(--ink);
+  background-color: var(--bg);
+  line-height: 1.5;
+}
+
+h1,
+h2 {
+  font-family: var(--font-h1);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+h3,
+h4 {
+  font-family: var(--font-h2);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--ink);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 110px 24px 60px;
+}
+
+section + section {
+  margin-top: 64px;
+}
+
+.page-intro h2 {
+  font-size: 3rem;
+  margin: 0 0 4px;
+}
+
+/* ---------- cartoon 3D boxes ----------
+   Anything with class "pop" sits up on a solid shadow and presses in
+   when clicked. Buttons and cards use it. */
+.pop {
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--lift) var(--lift) 0 var(--shadow);
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+a.pop:hover,
+button.pop:hover {
+  background: var(--highlight);
+}
+
+/* pressed in: the box moves into its shadow */
+a.pop:active,
+button.pop:active,
+.pop.pressed {
+  transform: translate(var(--lift), var(--lift));
+  box-shadow: 0 0 0 var(--shadow);
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 18px;
+  font: inherit;
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.placeholder {
+  background: var(--placeholder);
+}
+
+footer {
+  border-top: 2px solid var(--line);
+  background: var(--ink);
+  color: var(--wire-white);
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: var(--wire-white);
+  font-family: var(--font-body2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

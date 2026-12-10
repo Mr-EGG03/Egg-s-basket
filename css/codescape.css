@@ -1,0 +1,68 @@
+/* codescape.css: jump-to buttons and one player per sketch */
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0 8px;
+}
+
+.jump strong {
+  font-family: var(--font-h2);
+  font-size: 1.3rem;
+}
+
+.sketch {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+  scroll-margin-top: 100px;
+}
+
+.sketch + .sketch {
+  margin-top: 64px;
+}
+
+.player {
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.player iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+  background: var(--surface);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.sketch h2 {
+  font-size: 2.2rem;
+  margin: 0 0 6px;
+}
+
+.how {
+  font-family: var(--font-body2);
+}
+
+.sketch-text {
+  white-space: pre-line;
+}
+
+.sketch:target .player {
+  outline: 4px dashed var(--line);
+  outline-offset: 6px;
+}
+
+@media (max-width: 760px) {
+  .sketch {
+    grid-template-columns: 1fr;
+  }
+}

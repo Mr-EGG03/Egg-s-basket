@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code scape | EGG carton</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/colours-fonts.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/codescape.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="./index.html">[EGG carton]</a>
+      <nav aria-label="Pages">
+        <ul>
+          <li class="home"><a href="./index.html">Home</a></li>
+          <li class="about"><a href="./about.html">About</a></li>
+          <li class="gallery"><a href="./gallery.html">Gallery</a></li>
+          <li class="code"><a href="./codescape.html" aria-current="page">Code scape</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="page-intro">
+        <h2>Code scape</h2>
+        <p>Interactive sketches in HTML, CSS and JavaScript. Play with them right here.</p>
+        <!-- one button per sketch in content/sketches.js -->
+        <div class="jump" id="jump"><strong>Jump to:</strong></div>
+      </section>
+
+      <div id="sketches"></div>
+    </main>
+
+    <!-- one copy of this is made for every sketch -->
+    <template id="sketch-template">
+      <section class="sketch">
+        <div>
+          <div class="player pop"><iframe loading="lazy"></iframe></div>
+          <div class="controls">
+            <button class="btn pop restart" type="button">&#8635; Restart</button>
+            <button class="btn pop fullscreen" type="button">&#x26F6; Fullscreen</button>
+            <a class="btn pop view-code" target="_blank" rel="noopener">&lt;/&gt; View code</a>
+          </div>
+        </div>
+        <div>
+          <h2></h2>
+          <p class="year"></p>
+          <p class="how"></p>
+          <p class="sketch-text"></p>
+        </div>
+      </section>
+    </template>
+
+    <footer>
+      <span>&copy; 2026 EGG carton &middot; Interaction design portfolio</span>
+      <a href="./about.html#contact">Contact &amp; CV</a>
+    </footer>
+    <script src="content/projects.js"></script>
+    <script src="content/sketches.js"></script>
+    <script src="js/cards.js"></script>
+    <script src="js/codescape.js"></script>
+  </body>
+</html>
