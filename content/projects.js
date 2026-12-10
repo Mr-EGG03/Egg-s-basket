@@ -1,80 +1,65 @@
 /*
-  projects.js: THE ONE PLACE TO ADD PROJECTS
+  projects.js: YOUR PROJECTS. Everything in the Gallery comes from this list.
 
   How to add a project:
-  1. Make a folder for its images:  images/projects/<your-id>/
-  2. Copy the EMPTY TEMPLATE below, paste it inside the list at the bottom,
-     and fill it in. Keep the comma after the closing } of each project.
-  3. Save and refresh the page. The site builds the cards from this list.
+  1. Make a folder for its images:  images/projects/<id>/
+  2. Copy the EMPTY TEMPLATE, paste it into the list below and fill it in.
+     Keep the comma after the closing } of each project.
+  3. Save and refresh the page.
 
-  Which page shows it:
-  - Gallery page:      every project
-  - Landing page:      projects with  featured: true
-  - About page (hobby
-    break-through):    projects with  hobby: true
-  - Code scape page:   projects with a  play  link (a folder in codescape/)
+  Where it shows up:
+  - Gallery:            every project (click a card to open its window)
+  - Home:               projects with  featured: true  (pick 3)
+  - About, hobby part:  projects with  hobby: true
+  - Code scape link:    set  sketch  to a sketch id from content/sketches.js
 
   ------------------------- EMPTY TEMPLATE -------------------------
   {
-    id: "",            // short name, no spaces, e.g. "t-62"
+    id: "",              // short name, no spaces, e.g. "t-62"
     title: "",
     year: "",
-    tags: [],          // e.g. ["interaction", "making", "code", "hobby"]
-    cover: "",         // e.g. "images/projects/t-62/cover.webp"
-    images: [
-      "",
+    context: "",         // e.g. "Course: Interaction Design 2" or "Personal"
+    role: "",            // e.g. "Solo" or "Team of 4, prototyping lead"
+    tools: [],           // e.g. ["Figma", "Arduino", "Cardboard"]
+    tags: [],            // used for the Gallery filters, e.g. ["interaction", "making"]
+    cover: "",           // card image, e.g. "images/projects/t-62/cover.webp"
+    hero: "",            // big image at the top of the window (can be the same as cover)
+    brief: ``,           // between the `backticks` you can write several lines
+    process: ``,
+    outcome: ``,
+    images: [            // process images: [image path, caption]
+      ["", ""],
     ],
-    text: ``,          // between the `backticks` you can write several lines
-    featured: false,   // true = show on the landing page
-    hobby: false,      // true = show in the hobby section on the About page
-    play: "",          // code projects only, e.g. "codescape/itsocks/index.html"
+    learned: ``,
+    featured: false,     // true = on the Home page
+    hobby: false,        // true = in the hobby part of the About page
+    sketch: "",          // optional: id of a sketch in content/sketches.js
   },
   ------------------------------------------------------------------
 */
 
 const projects = [
-  // EXAMPLE: delete this one once you have added your own
+  // EXAMPLE: delete once you have added your own
   {
     id: "example",
     title: "Example project",
     year: "2026",
+    context: "Personal",
+    role: "Solo",
+    tools: ["Figma", "Cardboard"],
     tags: ["example", "making"],
     cover: "images/projects/example/cover.svg",
+    hero: "images/projects/example/cover.svg",
+    brief: `What was the question or problem?`,
+    process: `How did you get there? Sketches, prototypes, tests.`,
+    outcome: `What did you end up with?`,
     images: [
-      "images/projects/example/cover.svg",
-      "images/projects/example/before.svg",
-      "images/projects/example/after.svg",
+      ["images/projects/example/before.svg", "An early version"],
+      ["images/projects/example/after.svg", "The final version"],
     ],
-    text: `This is where the project story goes.
-
-What was the brief, what did you make, and what did you learn?`,
+    learned: `What would you do differently next time?`,
     featured: true,
     hobby: true,
-    play: "",
-  },
-
-  // EXAMPLE CODE PROJECT: shows how the Code scape page works
-  {
-    id: "example-code",
-    title: "Example code toy",
-    year: "2026",
-    tags: ["example", "code"],
-    cover: "images/projects/example/cover.svg",
-    images: [],
-    text: `A tiny HTML, CSS and JavaScript project. Click "Try it" to play.`,
-    featured: false,
-    hobby: false,
-    play: "codescape/example/index.html",
+    sketch: "example",
   },
 ];
-
-/*
-  BEFORE & AFTER slider on the About page.
-  Use two photos taken from the same angle.
-*/
-const beforeAfter = {
-  title: "Beginning and end",
-  text: "Drag the line to compare the first shading with the finished model.",
-  before: "images/projects/example/before.svg",
-  after: "images/projects/example/after.svg",
-};

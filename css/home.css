@@ -1,0 +1,83 @@
+/* home.css: intro graphic and the intro row */
+.home-page header {
+  background: color-mix(in srgb, var(--surface) calc(var(--p, 1) * 100%), transparent);
+  border-bottom-color: color-mix(in srgb, var(--line) calc(var(--p, 1) * 100%), transparent);
+}
+
+.home-page .logo {
+  transform-origin: top left;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 14vh;
+  background: var(--placeholder);
+  border-bottom: 2px solid var(--line);
+  opacity: calc(1 - var(--p, 0));
+}
+
+.hero-tagline {
+  font-family: var(--font-h2);
+  font-size: 1.6rem;
+  margin: 0 0 20px;
+}
+
+.hero-hint {
+  font-size: 0.9rem;
+  animation: nudge 1.6s ease-in-out infinite;
+}
+
+@keyframes nudge {
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+.home-page main {
+  padding-top: 60px;
+}
+
+.see-all {
+  margin-top: 28px;
+}
+
+.intro-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.intro-row h2 {
+  font-size: 2.2rem;
+  margin: 0 0 10px;
+}
+
+.intro-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.teaser {
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.teaser iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .intro-row {
+    grid-template-columns: 1fr;
+  }
+}

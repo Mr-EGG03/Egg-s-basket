@@ -1,11 +1,142 @@
-/* gallery.css: tag filter buttons */
+/* gallery.css: tag filters and the project window */
 .filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 28px;
+  gap: 12px;
+  margin: 16px 0 32px;
 }
 
 .filters .btn[aria-pressed="true"] {
-  background: var(--gallery-colour);
+  background: var(--highlight);
+  transform: translate(var(--lift), var(--lift));
+  box-shadow: 0 0 0 var(--shadow);
+}
+
+/* the window: the gallery greys out behind it */
+.window-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.window-backdrop.open {
+  display: flex;
+}
+
+.window {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 36px 48px 40px;
+}
+
+.window-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 1;
+}
+
+.window h2 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 6px 0 24px;
+  padding: 0;
+  list-style: none;
+  color: var(--ink-soft);
+}
+
+.hero-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--placeholder);
+}
+
+.bpo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin: 32px 0;
+}
+
+.bpo h3,
+.window h3 {
+  font-size: 1.6rem;
+  margin: 0 0 6px;
+}
+
+.bpo p,
+.learned {
+  white-space: pre-line;
+  margin: 0;
+}
+
+.process-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin: 12px 0 32px;
+}
+
+.process-images figure {
+  margin: 0;
+}
+
+.process-images img {
+  width: 100%;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--placeholder);
+}
+
+.process-images figcaption {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  margin-top: 6px;
+}
+
+.sketch-link {
+  margin-top: 24px;
+}
+
+/* previous / next sit on either side of the window */
+.step {
+  flex: none;
+  width: 52px;
+  height: 52px;
+  font-size: 1.4rem;
+  padding: 0;
+}
+
+@media (max-width: 760px) {
+  .window {
+    padding: 24px 20px;
+  }
+  .bpo {
+    grid-template-columns: 1fr;
+  }
+  .window-backdrop {
+    flex-wrap: wrap;
+    align-content: center;
+  }
+  .step {
+    order: 2;
+  }
 }

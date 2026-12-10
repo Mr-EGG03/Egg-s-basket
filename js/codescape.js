@@ -1,44 +1,45 @@
-// codescape.js: shows every project with a  play  link, and runs it in the player
+// codescape.js: one player per sketch in content/sketches.js,
+// with "Jump to" buttons at the top. codescape.html#id jumps to that sketch.
 
-const codeGrid = document.getElementById("code-grid");
-const player = document.getElementById("player");
-const playerFrame = document.getElementById("player-frame");
-let lastCard = null;
+const jump = document.getElementById("jump");
+const list = document.getElementById("sketches");
+const template = document.getElementById("sketch-template");
 
-function openPlayer(project) {
-  lastCard = document.activeElement;
-  document.getElementById("player-title").textContent = project.title;
-  document.getElementById("player-open").href = project.play;
-  playerFrame.src = project.play;
-  player.classList.add("open");
-  document.body.classList.add("no-scroll");
-  document.getElementById("player-close").focus();
-}
+sketches.forEach((sketch) => {
+  // jump-to button
+  const button = document.createElement("a");
+  button.className = "btn pop";
+  button.href = "#" + sketch.id;
+  button.textContent = sketch.title;
+  jump.appendChild(button);
 
-function closePlayer() {
-  player.classList.remove("open");
-  document.body.classList.remove("no-scroll");
-  playerFrame.src = "about:blank"; // stops the project running in the background
-  if (lastCard) lastCard.focus();
-}
+  // the sketch block, copied from the <template> in codescape.html
+  const block = template.content.firstElementChild.cloneNode(true);
+  block.id = sketch.id;
+  const frame = block.querySelector("iframe");
+  frame.title = sketch.title;
+  frame.src = sketch.folder;
+  block.querySelector("h2").textContent = sketch.title;
+  block.querySelector(".year").textContent = sketch.year;
+  block.querySelector(".how").textContent = sketch.how;
+  block.querySelector(".sketch-text").textContent = sketch.text;
 
-document.getElementById("player-close").addEventListener("click", closePlayer);
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && player.classList.contains("open")) closePlayer();
+  block.querySelector(".restart").addEventListener("click", () => {
+    frame.src = sketch.folder; // reloads the sketch from the start
+  });
+  block.querySelector(".fullscreen").addEventListener("click", () => {
+    if (frame.requestFullscreen) frame.requestFullscreen();
+    else window.open(sketch.folder, "_blank");
+  });
+  const code = block.querySelector(".view-code");
+  if (sketch.code) code.href = sketch.code;
+  else code.remove();
+
+  list.appendChild(block);
 });
 
-projects
-  .filter((project) => project.play)
-  .forEach((project) => {
-    const card = makeCard(project, openPlayer);
-    card.classList.add("code-card");
-
-    const text = document.createElement("p");
-    text.textContent = project.text;
-    const tryIt = document.createElement("span");
-    tryIt.className = "btn";
-    tryIt.textContent = "Try it";
-    card.querySelector(".card-body").append(text, tryIt);
-
-    codeGrid.appendChild(card);
-  });
+// the blocks are built after the page loads, so scroll to #id once they exist
+if (location.hash) {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target) target.scrollIntoView();
+}

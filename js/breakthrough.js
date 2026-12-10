@@ -43,10 +43,8 @@ setInterval(() => {
   draw();
 }, 50);
 
-// mouse wheel / trackpad
 window.addEventListener("wheel", (e) => push(e.deltaY), { passive: true });
 
-// touch screens
 let touchY = null;
 window.addEventListener("touchstart", (e) => (touchY = e.touches[0].clientY), { passive: true });
 window.addEventListener(
@@ -59,12 +57,10 @@ window.addEventListener(
   { passive: true },
 );
 
-// keyboard
 window.addEventListener("keydown", (e) => {
   if (["ArrowDown", "PageDown", " "].includes(e.key)) push(250);
 });
 
-// click or Enter on the wall
 barrier.addEventListener("click", breakThrough);
 barrier.addEventListener("keydown", (e) => {
   if (e.key === "Enter") breakThrough();

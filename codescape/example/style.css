@@ -4,7 +4,7 @@ body {
   min-height: 100vh;
   margin: 0;
   font-family: sans-serif;
-  background: #f8e88e;
+  background: #f4f4f4;
 }
 #egg {
   font-size: 6rem;
@@ -14,4 +14,15 @@ body {
 }
 #egg:active {
   transform: scale(0.9);
+}
+#egg {
+  width: 90px;
+  height: 120px;
+  border: 3px solid #222;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  background: #fff;
+  box-shadow: 5px 5px 0 #222;
+}
+#egg.hatched {
+  background: #d9d9d9;
 }

@@ -1,35 +1,32 @@
 # Egg-s-basket
 
-EGG carton, an interaction design portfolio. Plain HTML, CSS and JavaScript: no build step, just open `index.html`.
+EGG carton, an interaction design portfolio. Plain HTML, CSS and JavaScript with no build step: open `index.html` (or use VS Code Live Server).
 
-## Adding a project
+## Adding content
 
-Everything shown on the site comes from **`content/projects.js`**. Open it, copy the empty template at the top, paste it into the list and fill it in. Put the project's images in `images/projects/<project-id>/`.
+Everything on the site comes from the files in **`content/`**. Each one starts with an empty template to copy.
 
-- `featured: true` shows it on the landing page
-- `hobby: true` shows it in the hobby section at the bottom of the About page
-- `play: "codescape/<folder>/index.html"` puts it on the Code scape page
+| File | What it fills |
+| --- | --- |
+| `content/projects.js` | Gallery cards and project windows. `featured: true` puts a project on Home, `hobby: true` in the hobby part of About |
+| `content/sketches.js` | Code scape: one player per sketch, plus the "Jump to" buttons |
+| `content/about.js` | About text, skills & tools, contact links, CV, and the before & after slider |
+| `content/home.js` | Home tagline, intro text and which sketch plays live |
 
-The before & after slider on the About page is set at the bottom of the same file.
+Images go in `images/projects/<project-id>/`. Code sketches go in their own folder in `codescape/` (copy `codescape/example/`). Replace `cv/CV.pdf` with your CV.
 
-## Adding a code project
+## Colours and fonts
 
-Make a folder in `codescape/` with its own `index.html`, CSS and JS (see `codescape/example/`), then add a project in `content/projects.js` with a `play` link to it.
-
-## CV
-
-Replace `cv/CV.pdf` with your own CV, keeping the same name.
+`css/colours-fonts.css` holds every colour and font. The site is greyscale for now; your Figma colours (Portfolio 2.0 styles) are all there as variables, e.g. `var(--HomeAccent)`, ready to swap in.
 
 ## Files
 
 | Folder | What's in it |
 | --- | --- |
-| `index.html`, `about.html`, `codescape.html`, `gallery.html` | the four pages |
-| `content/` | your projects (the only file you need to edit to add work) |
-| `css/` | one stylesheet per job: `base` (fonts, colours), `nav` (folder tabs), `cards` (project cards and pop-up), then one per page |
-| `js/` | small scripts: `cards` and `lightbox` are shared, the rest belong to one page each |
-| `images/` | favicon and project photos |
-| `codescape/` | the code projects people can try |
-| `cv/` | your CV |
+| `index.html`, `about.html`, `gallery.html`, `codescape.html` | the four pages |
+| `content/` | your projects, sketches and text |
+| `css/` | `colours-fonts` (colours, fonts), `base` (text, buttons, 3D boxes), `nav` (folder tabs), `cards`, then one per page |
+| `js/` | small scripts: `cards` is shared, the rest belong to one page each |
+| `images/`, `codescape/`, `cv/` | pictures, code sketches, CV |
 
-The example project, example images and `codescape/example/` can be deleted once you have your own.
+Delete the example project, example images and `codescape/example/` once you have your own.

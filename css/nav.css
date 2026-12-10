@@ -9,16 +9,16 @@ header {
   justify-content: space-between;
   align-items: flex-end;
   padding: 0 24px;
-  background: var(--paper);
-  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+  border-bottom: 2px solid var(--line);
 }
 
 .logo {
-  font-family: var(--title-font);
-  font-size: 1.6rem;
+  font-family: var(--font-h1);
+  font-size: 2rem;
   text-decoration: none;
   color: var(--ink);
-  padding: 14px 0;
+  padding: 10px 0;
   white-space: nowrap;
 }
 
@@ -34,53 +34,51 @@ nav ul {
 nav a {
   display: block;
   min-width: 96px;
-  padding: 10px 16px 8px;
-  border: 1px solid var(--line);
+  padding: 10px 16px 6px;
+  border: 2px solid var(--line);
   border-bottom: none;
   border-radius: var(--radius) var(--radius) 0 0;
+  background: var(--surface);
   text-decoration: none;
-  background: white;
   white-space: nowrap;
-  transition: padding-top 0.2s ease;
+  transition: padding-top 0.15s ease;
 }
 
 nav a:hover {
   padding-top: 4px;
-  color: var(--ink);
 }
 
-nav .home a:hover,
-nav .home a[aria-current="page"] {
-  background: var(--home-colour);
-}
-nav .about a:hover,
-nav .about a[aria-current="page"] {
-  background: var(--about-colour);
-}
-nav .code a:hover,
-nav .code a[aria-current="page"] {
-  background: var(--code-colour);
-}
-nav .gallery a:hover,
-nav .gallery a[aria-current="page"] {
-  background: var(--gallery-colour);
-}
-
-/* the current page's tab sits a little taller */
 nav a[aria-current="page"] {
   padding-top: 16px;
 }
 
-@media (max-width: 640px) {
+nav .home a[aria-current="page"],
+nav .home a:hover {
+  background: var(--home-accent);
+}
+nav .about a[aria-current="page"],
+nav .about a:hover {
+  background: var(--about-accent);
+}
+nav .gallery a[aria-current="page"],
+nav .gallery a:hover {
+  background: var(--gallery-accent);
+}
+nav .code a[aria-current="page"],
+nav .code a:hover {
+  background: var(--code-accent);
+}
+
+@media (max-width: 680px) {
   header {
-    padding: 0 12px;
+    padding: 0 10px;
   }
   .logo {
-    font-size: 1.1rem;
+    font-size: 1.3rem;
   }
   nav a {
     min-width: 0;
-    padding: 8px 8px 6px;
+    padding: 8px 8px 4px;
     font-size: 0.85rem;
   }
   nav a[aria-current="page"] {

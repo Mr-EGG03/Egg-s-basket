@@ -1,0 +1,77 @@
+/*
+  colours-fonts.css: every colour and font on the site lives here.
+
+  The site is greyscale for now (the "WIRE" section below is what the pages
+  use). Your Figma colours are all listed underneath as variables, ready to
+  place. To colour something, swap a wire variable for a Figma one, e.g.
+    --page-accent: var(--wire-mid);   ->   --page-accent: var(--HomeAccent);
+*/
+@import url("https://fonts.googleapis.com/css2?family=Jersey+15&family=Jockey+One&family=Kantumruy+Pro:wght@400;700&display=swap");
+
+:root {
+  /* ---------- FONTS (from the Figma text styles) ---------- */
+  --font-h1: "Jersey 15", sans-serif; /* H1: main headings, 32px in Figma */
+  --font-h2: "Jersey 15", sans-serif; /* H2: page subheadings, 24px in Figma */
+  --font-body1: "Kantumruy Pro", sans-serif; /* Body1: the basic text for the page */
+  --font-body2: "Jockey One", sans-serif; /* Body2: contact me font */
+
+  /* ---------- FIGMA COLOURS (Portfolio 2.0 colour styles) ---------- */
+  /* backgrounds, text and borders */
+  --BGlight: #f6f8f9; /* Light background colour */
+  --BGmid: #e1e1e6; /* Medium grey background */
+  --BGdark: #bfc0c9; /* Dark grey background */
+  --TextColour: #312d29;
+  --BorderColour: #3d3225;
+  --Exit: #e40e0e; /* named "Eixt" in Figma */
+  --Fav: #ffa528;
+
+  /* Home */
+  --HomeAccent: #ffee00;
+  --HomeLight: #98d0ff;
+  --HomeMid: #58adf4;
+  --HomeDark: #1780d8;
+
+  /* About */
+  --AboutAccent: #8923f7;
+  --AboutLight: #fedb13;
+  --AboutMid: #f5aa20;
+  --AboutDark: #ff9122;
+
+  /* Program (Code scape) */
+  --ProgramAccent: #60df20;
+  --ProgramLight: #a977de;
+  --ProgramMid: #8923f7;
+  --ProgramDark: #671aba;
+
+  /* Project (Gallery) */
+  --ProjectAccent: #cd0c0c;
+  --ProjectLight: #96f566;
+  --ProjectMid: #60df20;
+  --ProjectDark: #65bf0d;
+
+  /* ---------- WIRE (what the site uses right now: greyscale) ---------- */
+  --wire-white: #ffffff;
+  --wire-light: #f4f4f4;
+  --wire-mid: #d9d9d9;
+  --wire-dark: #8a8a8a;
+  --wire-ink: #222222;
+
+  /* ---------- ROLES: the pages only use these names ---------- */
+  --bg: var(--wire-light);
+  --surface: var(--wire-white);
+  --placeholder: var(--wire-mid);
+  --ink: var(--wire-ink);
+  --ink-soft: var(--wire-dark);
+  --line: var(--wire-ink);
+  --shadow: var(--wire-ink); /* the solid cartoon shadow */
+  --highlight: var(--wire-mid); /* current tab, hover, active filter */
+
+  /* each page can get its own accent later, e.g. var(--HomeAccent) */
+  --home-accent: var(--wire-mid);
+  --about-accent: var(--wire-mid);
+  --gallery-accent: var(--wire-mid);
+  --code-accent: var(--wire-mid);
+
+  --radius: 10px;
+  --lift: 5px; /* how far boxes stick out (shadow offset) */
+}
