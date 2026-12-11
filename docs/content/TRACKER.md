@@ -33,7 +33,7 @@ These are the ones recruiters read closest. Add a row for each.
 
 | Sketch | Template | Draft | Status | What's missing |
 | --- | --- | --- | --- | --- |
-| [ ... ] | code-sketch.md | – | ⬜ | code files + side panel text |
+| Down Periscope | code-sketch.md | [periscope-down.md](drafts/periscope-down.md) | ✅ | optional: Gallery case study, public code link |
 | [ ... ] | code-sketch.md | – | ⬜ | |
 
 ## Hobby projects (from the old A3 site)
