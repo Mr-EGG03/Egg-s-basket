@@ -4,7 +4,6 @@
 | --- | --- |
 | `tagline` | Interaction design, built by hand [ check ] |
 | `intro` | I'm Ethan, a second-year interaction design student looking for an internship starting September 2027. |
-| `teaserSketch` | [ needs a sketch first ] |
 
 ## `introText`
 
@@ -12,4 +11,4 @@ Scale modelling is where I learned to make things: reading references, planning 
 
 ## Featured projects
 
-Picks: [ uni project? ], hurricane, [ ... ]
+Set `featured: true` on these in content/projects.js (Home shows only the first 3 in the list). Picks: [ uni project? ], hurricane, [ ... ]
