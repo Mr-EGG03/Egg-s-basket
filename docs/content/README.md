@@ -18,7 +18,7 @@ This folder is where you **write** content before it goes on the site. Nothing i
 | [project.md](templates/project.md) | Any project: a full uni case study or a short hobby snapshot | Gallery card + project window, Home if featured |
 | [code-sketch.md](templates/code-sketch.md) | An interactive HTML/CSS/JS sketch | Code scape page |
 | [about.md](templates/about.md) | Bio, skills, contact, CV, before/after slider | About page and its hobby part |
-| [home.md](templates/home.md) | Intro line, featured picks, code teaser | Home page |
+| [home.md](templates/home.md) | Tagline, intro, featured picks | Home page |
 
 ## Writing tips
 
