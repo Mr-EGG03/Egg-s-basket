@@ -27,10 +27,13 @@ sketches.forEach((sketch) => {
   block.querySelector(".restart").addEventListener("click", () => {
     frame.src = sketch.folder; // reloads the sketch from the start
   });
+  // fullscreen shows the player (sketch + exit button) on its own
+  const player = block.querySelector(".player");
   block.querySelector(".fullscreen").addEventListener("click", () => {
-    if (frame.requestFullscreen) frame.requestFullscreen();
+    if (player.requestFullscreen) player.requestFullscreen();
     else window.open(sketch.folder, "_blank");
   });
+  block.querySelector(".exit-full").addEventListener("click", () => document.exitFullscreen());
   const code = block.querySelector(".view-code");
   if (sketch.code) code.href = sketch.code;
   else code.remove();

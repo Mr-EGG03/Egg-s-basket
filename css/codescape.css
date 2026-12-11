@@ -28,6 +28,28 @@
   aspect-ratio: 4 / 3;
 }
 
+.player {
+  position: relative;
+}
+
+/* only shown while the sketch is fullscreen */
+.exit-full {
+  display: none;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.player:fullscreen {
+  border: none;
+  border-radius: 0;
+  aspect-ratio: auto;
+}
+
+.player:fullscreen .exit-full {
+  display: inline-block;
+}
+
 .player iframe {
   width: 100%;
   height: 100%;
