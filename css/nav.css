@@ -24,6 +24,7 @@ header {
 
 nav ul {
   display: flex;
+  align-items: flex-end; /* every tab sits on the header line */
   gap: 4px;
   margin: 0;
   padding: 0;

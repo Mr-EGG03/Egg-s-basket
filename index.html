@@ -27,14 +27,16 @@
     <!-- intro graphic: the logo starts big in the middle and shrinks into the header as you scroll -->
     <section class="hero" aria-label="Introduction">
       <p class="hero-tagline" id="tagline"></p>
-      <p class="hero-hint">Scroll</p>
+      <p class="hero-hint" aria-label="Scroll down">
+        <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M4 4 L24 20 L44 4" /></svg>
+      </p>
     </section>
 
     <main>
-      <section>
+      <section class="highlights">
         <div class="page-intro"><h2>Highlighted projects</h2></div>
         <!-- filled from content/projects.js (featured: true) -->
-        <div class="card-grid" id="featured"></div>
+        <div class="featured" id="featured"></div>
         <a class="btn pop see-all" href="./gallery.html">See all projects &rarr;</a>
       </section>
 
@@ -44,12 +46,12 @@
           <p id="intro-text"></p>
           <div class="intro-buttons">
             <a class="btn pop" href="./about.html">About me</a>
-            <a class="btn pop" id="teaser-link" href="./codescape.html">Try a code sketch</a>
           </div>
         </div>
-        <!-- live sketch: pick which one in content/home.js -->
-        <div class="teaser pop" id="teaser">
-          <iframe id="teaser-frame" title="Live code sketch" loading="lazy"></iframe>
+        <!-- two big doors into the work -->
+        <div class="doors">
+          <a class="door pop" href="./gallery.html">Gallery<span>All my projects</span></a>
+          <a class="door pop" href="./codescape.html">Code scape<span>Play with my code sketches</span></a>
         </div>
       </section>
     </main>

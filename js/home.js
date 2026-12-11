@@ -39,14 +39,5 @@ setText("intro-text", home.introText);
 const featured = document.getElementById("featured");
 projects
   .filter((project) => project.featured)
+  .slice(0, 3) // only the first 3 are shown
   .forEach((project) => featured.appendChild(makeCard(project, { href: "gallery.html#" + project.id })));
-
-// live sketch teaser
-const teaser = sketches.find((sketch) => sketch.id === home.teaserSketch);
-if (teaser) {
-  document.getElementById("teaser-frame").src = teaser.folder;
-  document.getElementById("teaser-link").href = "codescape.html#" + teaser.id;
-} else {
-  document.getElementById("teaser").remove();
-  document.getElementById("teaser-link").remove();
-}
