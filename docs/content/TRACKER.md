@@ -12,7 +12,6 @@ Field names in the templates match the site's content files (`content/projects.j
 | --- | --- | --- | --- | --- |
 | Home: tagline + intro | home.md | [drafts/home.md](drafts/home.md) | ✏️ | final wording |
 | Home: 3 featured projects | home.md | [drafts/home.md](drafts/home.md) | ⬜ | pick 3 (ideally 1+ uni project) |
-| Home: code teaser | home.md | [drafts/home.md](drafts/home.md) | ⬜ | needs a code sketch first |
 | About: portrait + bio | about.md | [drafts/about.md](drafts/about.md) | ✏️ | university name, photo choice |
 | About: CV | about.md | [drafts/about.md](drafts/about.md) | ⬜ | CV PDF |
 | About: skills (incl. tools) | about.md | [drafts/about.md](drafts/about.md) | ✏️ | Design, Prototyping lists |

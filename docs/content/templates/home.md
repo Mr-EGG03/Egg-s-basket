@@ -6,7 +6,6 @@
 | --- | --- | --- |
 | `tagline` | [ ... ] | short line under the big logo |
 | `intro` | [ ... ] | one sentence: who you are and what you're looking for |
-| `teaserSketch` | [ ... ] | id of the sketch to show live on Home, or leave empty to hide |
 
 ## `introText`
 
@@ -16,4 +15,4 @@
 
 ## Featured projects
 
-Not set here: put `featured: true` on 3 projects in content/projects.js. Your picks: [ id ], [ id ], [ id ]
+Not set here: put `featured: true` on 3 projects in content/projects.js (Home shows only the first 3 in the list). Your picks: [ id ], [ id ], [ id ]
