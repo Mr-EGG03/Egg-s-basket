@@ -17,7 +17,7 @@ Images go in `images/projects/<project-id>/`. Code sketches go in their own fold
 
 ## Colours and fonts
 
-`css/colours-fonts.css` holds every colour and font. The site is greyscale for now; your Figma colours (Portfolio 2.0 styles) are all there as variables, e.g. `var(--HomeAccent)`, ready to swap in.
+`css/colours-fonts.css` holds every colour and font. Your Figma colours (Portfolio 2.0 styles) are at the top, and **Page colours** below them says which set each page uses: Light for tabs and big areas, Mid for the current tab, Dark for the shadows, and Accent only for the yolk animation when you click (`css/yolk.css` and `js/yolk.js`).
 
 ## Files
 
@@ -25,8 +25,8 @@ Images go in `images/projects/<project-id>/`. Code sketches go in their own fold
 | --- | --- |
 | `index.html`, `about.html`, `gallery.html`, `codescape.html` | the four pages |
 | `content/` | your projects, sketches and text |
-| `css/` | `colours-fonts` (colours, fonts), `base` (text, buttons, 3D boxes), `nav` (folder tabs), `cards`, then one per page |
-| `js/` | small scripts: `cards` is shared, the rest belong to one page each |
+| `css/` | `colours-fonts` (colours, fonts), `base` (text, buttons, 3D boxes), `nav` (folder tabs), `yolk` (click animation), `cards`, then one per page |
+| `js/` | small scripts: `cards` and `yolk` are shared, the rest belong to one page each |
 | `images/`, `codescape/`, `cv/` | pictures, code sketches, CV |
 
 Delete the example project, example images and `codescape/example/` once you have your own.

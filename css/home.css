@@ -1,9 +1,4 @@
 /* home.css: intro graphic and the intro row */
-/* the header line stays; only the header background fades in */
-.home-page header {
-  background: color-mix(in srgb, var(--surface) calc(var(--p, 1) * 100%), transparent);
-}
-
 .home-page .logo {
   transform-origin: top left;
 }
@@ -15,7 +10,7 @@
   align-items: center;
   justify-content: flex-end;
   padding-bottom: 14vh;
-  background: var(--placeholder);
+  background: var(--page-light);
   border-bottom: 2px solid var(--line);
   opacity: calc(1 - var(--p, 0));
 }
@@ -107,6 +102,7 @@
   font-size: 2.4rem;
   line-height: 1;
   text-decoration: none;
+  background: var(--page-light); /* the colour of the page it opens */
 }
 
 .door span {
