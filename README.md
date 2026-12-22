@@ -10,7 +10,7 @@ Everything on the site comes from the files in **`content/`**. Each one starts w
 | --- | --- |
 | `content/projects.js` | Gallery cards and project windows. `featured: true` puts a project on Home, `hobby: true` in the hobby part of About |
 | `content/sketches.js` | Code scape: one player per sketch, plus the "Jump to" buttons |
-| `content/about.js` | About text, skills & tools, contact links, CV, and the before & after slider |
+| `content/about.js` | About text, skills & tools, contact links, CV, the before & after slider, and the text + photo collage beside it |
 | `content/home.js` | Home tagline, intro text and which sketch plays live |
 
 Images go in `images/projects/<project-id>/`. Code sketches go in their own folder in `codescape/` (copy `codescape/example/`). Replace `cv/CV.pdf` with your CV.

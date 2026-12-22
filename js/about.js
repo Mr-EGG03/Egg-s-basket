@@ -37,6 +37,20 @@ about.contact
     contact.appendChild(li);
   });
 
+// the text and photo collage to the right of the before & after slider
+setText("story-title", hobbyStory.title);
+setText("story-text", hobbyStory.text);
+const collage = document.getElementById("collage");
+const photos = hobbyStory.images.filter(([src]) => src);
+collage.dataset.count = photos.length;
+photos.forEach(([src, alt]) => {
+  const img = document.createElement("img");
+  img.src = src;
+  img.alt = alt || "";
+  collage.appendChild(img);
+});
+if (!photos.length) collage.textContent = "Photo collage goes here";
+
 // hobby highlights open their window on the Gallery page
 const hobbyGrid = document.getElementById("hobby-grid");
 projects

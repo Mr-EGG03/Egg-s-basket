@@ -34,3 +34,13 @@ const beforeAfter = {
   after: "images/hobby/after.webp",
   afterAlt: "After: The same Space Marine finished in blue-grey armour with a red and yellow shoulder, weathered legs and a gravel base",
 };
+
+// The space to the right of the slider: a block of text with a photo collage under it
+const hobbyStory = {
+  title: "Your heading here",
+  text: `Your text goes here.`, // between the `backticks` you can write several lines
+  images: [
+    // [image path, alt text], best with 3 to 6 photos
+    ["", ""],
+  ],
+};

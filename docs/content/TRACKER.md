@@ -17,6 +17,7 @@ Field names in the templates match the site's content files (`content/projects.j
 | About: skills (incl. tools) | about.md | [drafts/about.md](drafts/about.md) | ✏️ | Design, Prototyping lists |
 | About: contact | about.md | [drafts/about.md](drafts/about.md) | ✏️ | project Instagram |
 | Hobby: before/after slider | about.md | [drafts/about.md](drafts/about.md) | ✅ | – |
+| Hobby: text + collage | about.md | [drafts/about.md](drafts/about.md) | ⬜ | heading, text and 3 to 6 photos |
 | Hobby: cards | – | – | ✅ | – |
 
 ## Uni / design projects (case studies)

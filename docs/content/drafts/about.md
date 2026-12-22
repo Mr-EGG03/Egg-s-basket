@@ -46,4 +46,12 @@ Replace `cv/CV.pdf` with your CV. **Ready?** [ no ]
 | `after` | `images/hobby/after.webp` (old `SM-After2.JPG`, cropped and turned to line up with before) |
 | `afterAlt` | After: The same Space Marine finished in blue-grey armour with a red and yellow shoulder, weathered legs and a gravel base |
 
+## `hobbyStory` (text and collage to the right of the slider)
+
+| Field | Value |
+| --- | --- |
+| `title` | [ ... ] |
+| `text` | [ ... ] |
+| `images` | [ image path + alt text, best with 3 to 6 photos ] |
+
 Unused old photos that could become a hobby project later: `community-T1.JPG` (sharing the hobby at Warhammer stores), `Me&Dad.jpg`, `Me&Dad-Minis.jpg`, `MeHobby.jpg`.
