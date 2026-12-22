@@ -46,7 +46,7 @@ All seven are on the site in `content/projects.js`, so edit them there from now 
 | T-62 | [t-62.md](drafts/t-62.md) | 5 | ✅ | year, tools, learned |
 | Ork Kommandos | [ork-kommandos.md](drafts/ork-kommandos.md) | 6 | ✅ | same + finished? |
 | Death Korps of Krieg | [krieg.md](drafts/krieg.md) | 5 | ✅ | same + finished? |
-| Hawker Hurricane | [hurricane.md](drafts/hurricane.md) | 8 | ✅ | tools, learned, outcome, credit for the 2 factory reference photos |
+| Hawker Hurricane | [hurricane.md](drafts/hurricane.md) | 6 + 3 references | ✅ | tools, learned, outcome, permission to use the BAE Systems and Key.Aero photos |
 | Churchill Mk VIII | [churchill.md](drafts/churchill.md) | 5 | ✅ | same |
 | Hernkyn Yaegirs | [hernkyn-yaegirs.md](drafts/hernkyn-yaegirs.md) | 6 | ✅ | same + outcome |
 | Tiger I | [tiger.md](drafts/tiger.md) | 10 | ✅ | same, diorama when done |
