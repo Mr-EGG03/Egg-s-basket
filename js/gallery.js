@@ -53,6 +53,13 @@ function fill(project) {
   setText("w-outcome", project.outcome);
   setText("w-learned", project.learned);
 
+  // hide the heading of any part that has no text yet
+  ["w-brief", "w-process", "w-outcome", "w-learned"].forEach((id) => {
+    const text = document.getElementById(id);
+    text.hidden = !text.textContent.trim();
+    text.previousElementSibling.hidden = text.hidden;
+  });
+
   const images = document.getElementById("w-images");
   images.innerHTML = "";
   (project.images || [])
