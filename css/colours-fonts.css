@@ -65,7 +65,7 @@
    light:  tabs, big areas, button hover
    mid:    the tab of the page you are on
    dark:   the solid cartoon shadow, the selected filter
-   accent: only the yolk animation when you click
+   accent: the yolk animation when you click (Home's is also the before & after bar)
    on-mid and on-accent are the text colours on top of those two */
 .home-page,
 nav .home {

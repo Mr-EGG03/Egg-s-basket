@@ -17,7 +17,7 @@ Images go in `images/projects/<project-id>/`. Code sketches go in their own fold
 
 ## Colours and fonts
 
-`css/colours-fonts.css` holds every colour and font. Your Figma colours (Portfolio 2.0 styles) are at the top, and **Page colours** below them says which set each page uses: Light for tabs and big areas, Mid for the current tab, Dark for the shadows, and Accent only for the yolk animation when you click (`css/yolk.css` and `js/yolk.js`).
+`css/colours-fonts.css` holds every colour and font. Your Figma colours (Portfolio 2.0 styles) are at the top, and **Page colours** below them says which set each page uses: Light for tabs and big areas, Mid for the current tab, Dark for the shadows, and Accent for the yolk animation when you click (`css/yolk.css` and `js/yolk.js`).
 
 ## Files
 
