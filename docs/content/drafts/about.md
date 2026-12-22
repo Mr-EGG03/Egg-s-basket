@@ -41,9 +41,9 @@ Replace `cv/CV.pdf` with your CV. **Ready?** [ no ]
 | --- | --- |
 | `title` | Beginning and end |
 | `text` | Drag the line to compare the early shading with the finished look of this Space Marine, painted in Space Wolves colours. |
-| `before` | old `SM-before.JPG` (0.7 MB, resize) → `images/hobby/before.webp` |
-| `beforeAlt` | [ ... ] |
-| `after` | old `SM-After2.JPG` (0.8 MB, resize) → `images/hobby/after.webp` |
-| `afterAlt` | [ ... ] |
+| `before` | `images/hobby/before.webp` (cropped from old `SM-before.JPG`) |
+| `beforeAlt` | Before: Space Marine miniature with a raised chainsword, in plain grey undercoat and first shading |
+| `after` | `images/hobby/after.webp` (old `SM-After2.JPG`, cropped and turned to line up with before) |
+| `afterAlt` | After: The same Space Marine finished in blue-grey armour with a red and yellow shoulder, weathered legs and a gravel base |
 
 Unused old photos that could become a hobby project later: `community-T1.JPG` (sharing the hobby at Warhammer stores), `Me&Dad.jpg`, `Me&Dad-Minis.jpg`, `MeHobby.jpg`.

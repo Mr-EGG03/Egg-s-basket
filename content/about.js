@@ -29,8 +29,8 @@ and what you're looking for next.`,
 const beforeAfter = {
   title: "Before & after",
   text: "Drag the line to compare the first shading with the finished model.",
-  before: "images/projects/example/before.svg",
-  beforeAlt: "Before: the model with its first shading", // describe each photo
-  after: "images/projects/example/after.svg",
-  afterAlt: "After: the finished model",
+  before: "images/hobby/before.webp",
+  beforeAlt: "Before: Space Marine miniature with a raised chainsword, in plain grey undercoat and first shading", // describe each photo
+  after: "images/hobby/after.webp",
+  afterAlt: "After: The same Space Marine finished in blue-grey armour with a red and yellow shoulder, weathered legs and a gravel base",
 };
