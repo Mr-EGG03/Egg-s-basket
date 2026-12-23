@@ -1,10 +1,10 @@
 /*
   colours-fonts.css: every colour and font on the site lives here.
 
-  The site is greyscale for now (the "WIRE" section below is what the pages
-  use). Your Figma colours are all listed underneath as variables, ready to
-  place. To colour something, swap a wire variable for a Figma one, e.g.
-    --page-accent: var(--wire-mid);   ->   --page-accent: var(--HomeAccent);
+  1. FIGMA COLOURS: your Portfolio 2.0 colour styles.
+  2. SHARED ROLES: colours that are the same on every page.
+  3. PAGE COLOURS: which set each page (and its tab) uses.
+  To recolour something, swap the variable in part 2 or 3 for another one.
 */
 @import url("https://fonts.googleapis.com/css2?family=Jersey+15&family=Jockey+One&family=Kantumruy+Pro:wght@400;700&display=swap");
 
@@ -49,29 +49,62 @@
   --ProjectMid: #60df20;
   --ProjectDark: #65bf0d;
 
-  /* ---------- WIRE (what the site uses right now: greyscale) ---------- */
-  --wire-white: #ffffff;
-  --wire-light: #f4f4f4;
-  --wire-mid: #d9d9d9;
-  --wire-dark: #8a8a8a;
-  --wire-ink: #222222;
-
-  /* ---------- ROLES: the pages only use these names ---------- */
-  --bg: var(--wire-light);
-  --surface: var(--wire-white);
-  --placeholder: var(--wire-mid);
-  --ink: var(--wire-ink);
-  --ink-soft: var(--wire-dark);
-  --line: var(--wire-ink);
-  --shadow: var(--wire-ink); /* the solid cartoon shadow */
-  --highlight: var(--wire-mid); /* current tab, hover, active filter */
-
-  /* each page can get its own accent later, e.g. var(--HomeAccent) */
-  --home-accent: var(--wire-mid);
-  --about-accent: var(--wire-mid);
-  --gallery-accent: var(--wire-mid);
-  --code-accent: var(--wire-mid);
+  /* ---------- SHARED ROLES: the same on every page ---------- */
+  --bg: var(--BGlight);
+  --surface: #ffffff; /* header, cards and buttons */
+  --placeholder: var(--BGmid);
+  --ink: var(--TextColour);
+  --ink-soft: color-mix(in srgb, var(--TextColour) 72%, white);
+  --line: var(--BorderColour);
 
   --radius: 10px;
   --lift: 5px; /* how far boxes stick out (shadow offset) */
+}
+
+/* ---------- PAGE COLOURS ----------
+   light:  tabs, big areas, button hover
+   mid:    the tab of the page you are on
+   dark:   the solid cartoon shadow, the selected filter
+   accent: the yolk animation when you click (Home's is also the before & after bar)
+   on-mid and on-accent are the text colours on top of those two */
+.home-page,
+nav .home {
+  --page-light: var(--HomeLight);
+  --page-mid: var(--HomeMid);
+  --page-dark: var(--HomeDark);
+  --page-accent: var(--HomeAccent);
+  --on-mid: var(--TextColour);
+  --on-accent: var(--TextColour);
+}
+
+.about-page,
+nav .about {
+  --page-light: var(--AboutLight);
+  --page-mid: var(--AboutMid);
+  --page-dark: var(--AboutDark);
+  --page-accent: var(--AboutAccent);
+  --on-mid: var(--TextColour);
+  --on-accent: #ffffff;
+}
+
+.gallery-page,
+nav .gallery,
+.door.gallery {
+  --page-light: var(--ProjectLight);
+  --page-mid: var(--ProjectMid);
+  --page-dark: var(--ProjectDark);
+  --page-accent: var(--ProjectAccent);
+  --on-mid: var(--TextColour);
+  --on-accent: #ffffff;
+}
+
+.code-page,
+nav .code,
+.door.code {
+  --page-light: var(--ProgramLight);
+  --page-mid: var(--ProgramMid);
+  --page-dark: var(--ProgramDark);
+  --page-accent: var(--ProgramAccent);
+  --on-mid: #ffffff;
+  --on-accent: var(--TextColour);
 }

@@ -17,7 +17,7 @@ const allTags = [...new Set(projects.flatMap((project) => project.tags || []))].
 function show(tag) {
   shown = projects.filter((project) => tag === "all" || (project.tags || []).includes(tag));
   grid.innerHTML = "";
-  shown.forEach((project) => grid.appendChild(makeCard(project, { onClick: openWindow })));
+  shown.forEach((project) => grid.appendChild(makeCard(project, { onClick: openAfterYolk })));
   filters.querySelectorAll(".btn").forEach((button) => {
     button.setAttribute("aria-pressed", button.dataset.tag === tag);
   });
@@ -34,6 +34,11 @@ function show(tag) {
 });
 
 // ---------- the window ----------
+// wait for the yolk animation on the card before the window covers it
+function openAfterYolk(project) {
+  setTimeout(() => openWindow(project), yolkWait());
+}
+
 function fill(project) {
   setText("w-title", project.title);
   const meta = document.getElementById("w-meta");

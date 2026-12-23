@@ -40,6 +40,12 @@
   right: 16px;
 }
 
+button.exit-full,
+button.exit-full:hover {
+  background: var(--Exit);
+  color: #ffffff;
+}
+
 .player:fullscreen {
   border: none;
   border-radius: 0;

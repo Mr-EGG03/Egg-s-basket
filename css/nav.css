@@ -39,7 +39,7 @@ nav a {
   border: 2px solid var(--line);
   border-bottom: none;
   border-radius: var(--radius) var(--radius) 0 0;
-  background: var(--surface);
+  background: var(--page-light);
   text-decoration: none;
   white-space: nowrap;
   transition: padding-top 0.15s ease;
@@ -53,21 +53,10 @@ nav a[aria-current="page"] {
   padding-top: 16px;
 }
 
-nav .home a[aria-current="page"],
-nav .home a:hover {
-  background: var(--home-accent);
-}
-nav .about a[aria-current="page"],
-nav .about a:hover {
-  background: var(--about-accent);
-}
-nav .gallery a[aria-current="page"],
-nav .gallery a:hover {
-  background: var(--gallery-accent);
-}
-nav .code a[aria-current="page"],
-nav .code a:hover {
-  background: var(--code-accent);
+nav a[aria-current="page"],
+nav a:hover {
+  background: var(--page-mid);
+  color: var(--on-mid);
 }
 
 @media (max-width: 680px) {

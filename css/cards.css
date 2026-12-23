@@ -49,4 +49,5 @@
   border: 1.5px solid var(--line);
   border-radius: 20px;
   background: var(--bg);
+  color: var(--ink);
 }

@@ -57,13 +57,13 @@ section + section {
   border: 2px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
-  box-shadow: var(--lift) var(--lift) 0 var(--shadow);
+  box-shadow: var(--lift) var(--lift) 0 var(--page-dark);
   transition: transform 0.08s ease, box-shadow 0.08s ease;
 }
 
 a.pop:hover,
 button.pop:hover {
-  background: var(--highlight);
+  background: var(--page-light);
 }
 
 /* pressed in: the box moves into its shadow */
@@ -71,7 +71,7 @@ a.pop:active,
 button.pop:active,
 .pop.pressed {
   transform: translate(var(--lift), var(--lift));
-  box-shadow: 0 0 0 var(--shadow);
+  box-shadow: 0 0 0 var(--page-dark);
 }
 
 .btn {
@@ -90,7 +90,7 @@ button.pop:active,
 footer {
   border-top: 2px solid var(--line);
   background: var(--ink);
-  color: var(--wire-white);
+  color: var(--surface);
   padding: 18px 24px;
   display: flex;
   justify-content: space-between;
@@ -100,7 +100,7 @@ footer {
 }
 
 footer a {
-  color: var(--wire-white);
+  color: var(--surface);
   font-family: var(--font-body2);
 }
 

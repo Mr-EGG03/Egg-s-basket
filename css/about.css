@@ -50,7 +50,7 @@
 
 .contact {
   padding: 20px 24px;
-  background: var(--placeholder);
+  background: var(--page-light);
   border: 2px solid var(--line);
   border-radius: var(--radius);
 }
@@ -170,7 +170,7 @@
   top: 0;
   bottom: 0;
   width: 4px;
-  background: var(--line);
+  background: var(--HomeAccent);
   transform: translateX(-50%);
   pointer-events: none;
 }

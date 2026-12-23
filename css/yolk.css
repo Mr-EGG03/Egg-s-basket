@@ -1,0 +1,44 @@
+/* yolk.css: when you click a button, tab or card, the page's accent colour
+   spreads out from the click like a yolk, then fades. js/yolk.js starts it. */
+@property --yolk-size {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --yolk-strength {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+/* --x, --y (where you clicked) and --reach (how far to spread) come from yolk.js.
+   !important so the hover colour can't hide the yolk */
+.yolk {
+  --yolk-colour: color-mix(in srgb, var(--page-accent) var(--yolk-strength), transparent);
+  background-image: radial-gradient(
+    circle at var(--x) var(--y),
+    var(--yolk-colour) var(--yolk-size),
+    transparent var(--yolk-size)
+  ) !important;
+  animation: yolk 0.6s ease-out;
+}
+
+@keyframes yolk {
+  0% {
+    --yolk-size: 0px;
+    color: var(--on-accent);
+  }
+  55% {
+    --yolk-size: var(--reach);
+  }
+  70% {
+    --yolk-size: var(--reach);
+    --yolk-strength: 100%;
+    color: var(--on-accent);
+  }
+  100% {
+    --yolk-size: var(--reach);
+    --yolk-strength: 0%;
+  }
+}
