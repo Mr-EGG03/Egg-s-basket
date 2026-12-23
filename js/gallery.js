@@ -64,17 +64,28 @@ function fill(project) {
   images.innerHTML = "";
   (project.images || [])
     .filter(([src]) => src)
-    .forEach(([src, caption, alt]) => {
+    .forEach(([src, caption, alt, size]) => {
       const figure = document.createElement("figure");
+      if (size === "big") figure.className = "big";
       const img = document.createElement("img");
+      // the photo's shape decides how much of the row it gets (see gallery.css)
+      img.addEventListener("load", () => {
+        figure.style.setProperty("--shape", img.naturalWidth / img.naturalHeight);
+      });
       img.src = src;
       img.alt = alt || caption || "";
-      img.loading = "lazy";
-      const cap = document.createElement("figcaption");
-      cap.textContent = caption || "";
-      figure.append(img, cap);
+      figure.appendChild(img);
+      if (caption) {
+        const cap = document.createElement("figcaption");
+        cap.textContent = caption;
+        figure.appendChild(cap);
+      }
       images.appendChild(figure);
     });
+
+  const credits = document.getElementById("w-credits");
+  credits.textContent = project.credits || "";
+  credits.hidden = !project.credits;
 
   const sketchLink = document.getElementById("w-sketch");
   sketchLink.hidden = !project.sketch;

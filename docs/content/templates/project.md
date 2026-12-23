@@ -41,7 +41,7 @@ Two sizes:
 
 ## `images`
 
-<!-- Process images, each with a caption that says what step or decision it shows. -->
+<!-- Process images, each with a caption that says what step or decision it shows (or leave it empty). Mark the most important ones "big". Put photo credits in `credits`. -->
 
 | # | Image path | Caption | Alt text (optional, falls back to the caption) |
 | --- | --- | --- | --- |

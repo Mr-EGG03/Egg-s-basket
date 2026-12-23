@@ -88,15 +88,23 @@
   margin: 0;
 }
 
+/* photos sit in full rows without gaps: every photo in a row is the same height */
 .process-images {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
   margin: 12px 0 32px;
 }
 
 .process-images figure {
+  --row: 200px; /* smallest height of a row */
   margin: 0;
+  flex: var(--shape, 1.33) 1 calc(var(--shape, 1.33) * var(--row));
+  max-width: min(100%, calc(var(--shape, 1.33) * 360px));
+}
+
+.process-images .big {
+  --row: 300px;
 }
 
 .process-images img {
@@ -110,6 +118,12 @@
   font-size: 0.9rem;
   color: var(--ink-soft);
   margin-top: 6px;
+}
+
+.credits {
+  margin: -20px 0 32px;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
 }
 
 .sketch-link {

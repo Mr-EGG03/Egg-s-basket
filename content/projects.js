@@ -29,9 +29,10 @@
     brief: ``,           // between the `backticks` you can write several lines
     process: ``,
     outcome: ``,
-    images: [            // process images: [image path, caption, alt text]
+    images: [            // process images: [image path, caption, alt text, size]
       ["", "", ""],      // alt text describes the image; leave "" to use the caption
-    ],
+    ],                   // add "big" as a 4th item to make a photo bigger
+    credits: "",         // optional: who took any photos that aren't yours
     learned: ``,
     featured: false,     // true = on the Home page
     hobby: false,        // true = in the hobby part of the About page
@@ -164,16 +165,16 @@ const projects = [
     process: `I cut it open and built the internal structure from reference photos: wooden slats to shape the fabric skin and a fuel tank from a real tin can. The result works like an explanatory prototype more than a display piece.`,
     outcome: ``,
     images: [
-      ["images/projects/hurricane/01.webp", "The closed side", "Hawker Hurricane model in green and brown camouflage on a round stand"],
-      ["images/projects/hurricane/02.webp", "Cockpit and fuel tank", "Close-up of the open fuselage with a green seat, red fuel tank and metal frame"],
-      ["images/projects/hurricane/03.webp", "The cutaway side", "Hurricane model with its side cut open to show the frame inside"],
-      ["images/projects/hurricane/05.webp", "Building the subframe", "Unpainted fuselage half with thin rods forming the frame inside"],
-      ["images/projects/hurricane/06.webp", "Engine and cockpit before painting", "Unpainted Hurricane nose with the engine, seat and propeller in place"],
-      ["images/projects/hurricane/08.webp", "The frame after its green coat", "Close-up of the fuselage frame painted green"],
-      ["images/projects/hurricane/ref-brooklands.webp", "Reference: Hurricanes at Brooklands. Photo: BAE Systems, via This Day in Aviation", "Black and white photo of rows of Hurricane fuselage frames in a factory, with the slats that shape the canvas showing"],
-      ["images/projects/hurricane/ref-brockworth.webp", "Reference: Hurricane production at Gloster's Brockworth factory. Photo via Key.Aero", "Black and white photo of a long factory hall with lines of Hurricane fuselage frames"],
-      ["images/projects/hurricane/ref-assembly-1942.webp", "Reference: women assembling Hurricanes, 1942. Photo: IWM, via Wikimedia Commons", "Black and white photo of four women working on the frame of a Hurricane in a factory"],
+      ["images/projects/hurricane/02.webp", "", "Close-up of the open fuselage with a green seat, red fuel tank and metal frame", "big"],
+      ["images/projects/hurricane/03.webp", "", "Hurricane model with its side cut open to show the frame inside", "big"],
+      ["images/projects/hurricane/05.webp", "", "Unpainted fuselage half with thin rods forming the frame inside", "big"],
+      ["images/projects/hurricane/ref-assembly-1942.webp", "", "Black and white photo of four women working on the frame of a Hurricane in a factory", "big"],
+      ["images/projects/hurricane/08.webp", "", "Close-up of the fuselage frame painted green", "big"],
+      ["images/projects/hurricane/ref-brooklands.webp", "", "Black and white photo of rows of Hurricane fuselage frames in a factory, with the slats that shape the canvas showing"],
+      ["images/projects/hurricane/01.webp", "", "Hawker Hurricane model in green and brown camouflage on a round stand"],
+      ["images/projects/hurricane/06.webp", "", "Unpainted Hurricane nose with the engine, seat and propeller in place"],
     ],
+    credits: "Reference photos: IWM (via Wikimedia Commons) and BAE Systems (via This Day in Aviation).",
     learned: ``,
     featured: false,
     hobby: true,
