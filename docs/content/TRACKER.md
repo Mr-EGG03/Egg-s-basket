@@ -17,7 +17,8 @@ Field names in the templates match the site's content files (`content/projects.j
 | About: skills (incl. tools) | about.md | [drafts/about.md](drafts/about.md) | ✏️ | Design, Prototyping lists |
 | About: contact | about.md | [drafts/about.md](drafts/about.md) | ✏️ | project Instagram |
 | Hobby: before/after slider | about.md | [drafts/about.md](drafts/about.md) | ✅ | – |
-| Hobby: cards | – | – | ✏️ | come from projects with `hobby: true` |
+| Hobby: text + collage | about.md | [drafts/about.md](drafts/about.md) | ⬜ | heading, text and 3 to 6 photos |
+| Hobby: cards | – | – | ✅ | – |
 
 ## Uni / design projects (case studies)
 
@@ -38,19 +39,19 @@ These are the ones recruiters read closest. Add a row for each.
 
 ## Hobby projects (from the old A3 site)
 
-Text is pre-filled from the old site. Every one still needs **year, tools, image captions, alt text and `learned`**.
+All seven are on the site in `content/projects.js`, so edit them there from now on. Every one still needs **year, tools and `learned`**. Check the captions and alt text too.
 
-| Project | Draft | Photos | Need resizing | Status | What's missing |
-| --- | --- | --- | --- | --- | --- |
-| T-62 | [t-62.md](drafts/t-62.md) | 6 | 6 | ✏️📷 | year, tools, captions, alt text, learned |
-| Ork Kommandos | [ork-kommandos.md](drafts/ork-kommandos.md) | 12 | 12 | ✏️📷 | same + finished? pick ~6 best photos |
-| Death Korps of Krieg | [krieg.md](drafts/krieg.md) | 5 | 5 | ✏️📷 | same + finished? |
-| Hawker Hurricane | [hurricane.md](drafts/hurricane.md) | 8 | 1 | ✏️ | same + outcome |
-| Churchill Mk VIII | [churchill.md](drafts/churchill.md) | 5 | 2 | ✏️📷 | same |
-| Hernkyn Yaegirs | [hernkyn-yaegirs.md](drafts/hernkyn-yaegirs.md) | 6 | 6 | ✏️📷 | same + outcome |
-| Tiger I | [tiger.md](drafts/tiger.md) | 10 | 10 | ✏️📷 | same, diorama when done |
+| Project | Draft | Photos | Status | What's missing |
+| --- | --- | --- | --- | --- |
+| T-62 | [t-62.md](drafts/t-62.md) | 5 | ✅ | year, tools, learned |
+| Ork Kommandos | [ork-kommandos.md](drafts/ork-kommandos.md) | 6 | ✅ | same + finished? |
+| Death Korps of Krieg | [krieg.md](drafts/krieg.md) | 5 | ✅ | same + finished? |
+| Hawker Hurricane | [hurricane.md](drafts/hurricane.md) | 6 + 2 references | ✅ | tools, learned, outcome, permission to use the BAE Systems photo |
+| Churchill Mk VIII | [churchill.md](drafts/churchill.md) | 5 | ✅ | same |
+| Hernkyn Yaegirs | [hernkyn-yaegirs.md](drafts/hernkyn-yaegirs.md) | 6 | ✅ | same + outcome |
+| Tiger I | [tiger.md](drafts/tiger.md) | 10 | ✅ | same, diorama when done |
 
-"Need resizing" = over 300 KB or over 1600 px. Claude can batch convert these to WebP into `images/projects/<id>/` in one go.
+Photos were resized to WebP in `images/projects/<id>/`. The originals are in the old A3 site folder.
 
 ## Assets
 

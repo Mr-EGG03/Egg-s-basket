@@ -110,3 +110,8 @@ footer a {
     animation: none !important;
   }
 }
+
+/* hidden always wins, also on buttons and other styled elements */
+[hidden] {
+  display: none !important;
+}

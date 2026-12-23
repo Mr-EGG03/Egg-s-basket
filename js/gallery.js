@@ -58,21 +58,39 @@ function fill(project) {
   setText("w-outcome", project.outcome);
   setText("w-learned", project.learned);
 
+  // hide the heading of any part that has no text yet
+  ["w-brief", "w-process", "w-outcome", "w-learned"].forEach((id) => {
+    const text = document.getElementById(id);
+    text.hidden = !text.textContent.trim();
+    text.previousElementSibling.hidden = text.hidden;
+  });
+
   const images = document.getElementById("w-images");
   images.innerHTML = "";
   (project.images || [])
     .filter(([src]) => src)
-    .forEach(([src, caption, alt]) => {
+    .forEach(([src, caption, alt, size]) => {
       const figure = document.createElement("figure");
+      if (size === "big") figure.className = "big";
       const img = document.createElement("img");
+      // the photo's shape decides how much of the row it gets (see gallery.css)
+      img.addEventListener("load", () => {
+        figure.style.setProperty("--shape", img.naturalWidth / img.naturalHeight);
+      });
       img.src = src;
       img.alt = alt || caption || "";
-      img.loading = "lazy";
-      const cap = document.createElement("figcaption");
-      cap.textContent = caption || "";
-      figure.append(img, cap);
+      figure.appendChild(img);
+      if (caption) {
+        const cap = document.createElement("figcaption");
+        cap.textContent = caption;
+        figure.appendChild(cap);
+      }
       images.appendChild(figure);
     });
+
+  const credits = document.getElementById("w-credits");
+  credits.textContent = project.credits || "";
+  credits.hidden = !project.credits;
 
   const sketchLink = document.getElementById("w-sketch");
   sketchLink.hidden = !project.sketch;

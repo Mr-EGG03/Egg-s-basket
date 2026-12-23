@@ -49,4 +49,12 @@ Replace `cv/CV.pdf` with your CV and keep the name. **Ready?** [ yes / no ]
 | `after` | [ image path ] |
 | `afterAlt` | [ ... ] |
 
+## `hobbyStory` (text and collage to the right of the slider)
+
+| Field | Value |
+| --- | --- |
+| `title` | [ ... ] |
+| `text` | [ ... ] |
+| `images` | [ image path + alt text, best with 3 to 6 photos ] |
+
 The hobby cards under the slider come from projects with `hobby: true`, so there's nothing else to fill in here.
