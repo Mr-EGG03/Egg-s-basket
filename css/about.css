@@ -185,14 +185,14 @@
   grid-column: span 3;
 }
 
-/* 1 photo fills the space. 3 photos: a big one, a tall one and a small strip */
+/* 1 photo fills the space. 3 photos: a tall one, a square one and a small strip */
 .collage[data-count="1"] img {
   grid-column: 1 / -1;
 }
 
 .collage[data-count="3"] {
   min-height: 370px;
-  grid-template: 3.3fr 1fr / 1.75fr 1fr;
+  grid-template: 3fr 1fr / 9fr 10fr;
 }
 
 .collage[data-count="3"] img {
