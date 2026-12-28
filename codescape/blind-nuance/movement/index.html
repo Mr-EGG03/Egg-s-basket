@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>blind trust</title>
+</head>
+
+<body>
+  <script type="importmap">{ "imports": { "@ixfx":"../ixfx/core.js", "@ixfx/": "../ixfx/" } }</script>
+  <style>
+*,
+*:before,
+*:after,
+html,
+:root {
+  --font: system-ui;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 5em;
+  font-family: var(--font);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   overflow: hidden;
+   transition: background-color 0.05s linear;
+}
+   #stage {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 1em;
+    }
+
+    .bar {
+      position: relative;
+      width: 60vw;
+      height: 75vh;
+      border-radius: 0.3em;
+      overflow: hidden;
+      background-color: rgba(0, 0, 0, 0.15);
+    }
+
+    .bar>.fill {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 0; 
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    /* Mirroring */
+    #bar-left>.fill {
+      bottom: 0;
+    }
+
+    #bar-right>.fill {
+      top: 0;
+    }
+  </style>
+
+  <div id="stage">
+    <div id="bar-left" class="bar">
+      <div class="fill"></div>
+    </div>
+    <div id="bar-right" class="bar">
+      <div class="fill"></div>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+
+</html>

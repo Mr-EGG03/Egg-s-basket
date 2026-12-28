@@ -80,6 +80,23 @@ button.exit-full:hover {
   font-family: var(--font-body2);
 }
 
+/* sketches with  parts : players stacked in one column */
+.players {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.part-title {
+  font-family: var(--font-h2);
+  font-size: 1.5rem;
+  margin: 0 0 4px;
+}
+
+.players .how {
+  margin: 0 0 14px;
+}
+
 .sketch-text {
   white-space: pre-line;
 }
