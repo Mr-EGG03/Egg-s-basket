@@ -35,7 +35,8 @@ These are the ones recruiters read closest. Add a row for each.
 | Sketch | Template | Draft | Status | What's missing |
 | --- | --- | --- | --- | --- |
 | Down Periscope | code-sketch.md | [periscope-down.md](drafts/periscope-down.md) | ✅ | optional: Gallery case study, public code link |
-| [ ... ] | code-sketch.md | – | ⬜ | |
+| Cube in hand manipulation | code-sketch.md | [cube-in-hand.md](drafts/cube-in-hand.md) | ✏️ | try with a real hand |
+| Blind Nuance | code-sketch.md | [blind-nuance.md](drafts/blind-nuance.md) | ✅ | optional: other iterations, Gallery case study |
 
 ## Hobby projects (from the old A3 site)
 

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cube in hand manipulation</title>
+</head>
+
+<body>
+  <style>
+    *,
+    *:before,
+    *:after,
+    html,
+    body {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --hue: 100;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+      --bg: hsl(var(--hue), 10%, 80%);
+      --fg: hsl(var(--hue), 90%, 10%);
+      --size: 160px;          /* cube edge length */
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: var(--font);
+    }
+
+    /* readout of the hand values (replaces the ixfx data display) */
+    #readout {
+      position: fixed;
+      bottom: 8px;
+      left: 8px;
+      margin: 0;
+      font: 12px/1.4 ui-monospace, Consolas, monospace;
+      background: hsl(var(--hue), 10%, 90%);
+      padding: 6px 10px;
+      border-radius: 6px;
+      z-index: 1001;
+    }
+
+    /* small camera preview, mirrored so it feels like a mirror */
+    #preview {
+      position: fixed;
+      bottom: 8px;
+      right: 8px;
+      width: 160px;
+      border-radius: 6px;
+      transform: scaleX(-1);
+      display: none;
+      z-index: 1001;
+    }
+
+    #preview.on {
+      display: block;
+    }
+
+    /* start screen: the camera is only asked for after a click */
+    #start {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-content: center;
+      gap: 12px;
+      text-align: center;
+      padding: 24px;
+      background: hsl(var(--hue), 10%, 80%, 0.92);
+      z-index: 2000;
+    }
+
+    #start p {
+      max-width: 34em;
+      margin: 0 auto;
+    }
+
+    #start button {
+      justify-self: center;
+      font: inherit;
+      font-weight: 600;
+      padding: 10px 22px;
+      border: 2px solid var(--fg);
+      border-radius: 8px;
+      background: #fff;
+      cursor: pointer;
+    }
+
+    #start .small {
+      font-size: 0.85em;
+      opacity: 0.8;
+    }
+
+    section {
+      z-index: 100;
+    }
+
+    /* ---------- 3D cube ---------- */
+
+    /* Scene: holds the perspective and the position on the page */
+    .scene {
+      position: fixed;
+      right: 40%;
+      top: 35%;
+      width: var(--size);
+      height: var(--size);
+      perspective: 900px;
+      pointer-events: none;   /* the empty scene doesn't catch the mouse, only the faces do */
+      z-index: 1000;          /* keeps the cube above the Source panel */
+    }
+
+    /* Cuboid wrapper: centred on the scene, so rotation pivots about the cube's middle.
+       Its transform (matrix3d) is set from script.js.
+       NB: no opacity/filter on this element, they would flatten the 3D. */
+    #thing {
+      position: absolute;
+      inset: 0;
+      transform-style: preserve-3d;
+      --pose: hsl(0, 0%, 60%);   /* edge colour = current pose (grey = no C grip) */
+    }
+
+    #thing[data-pose="side"]       { --pose: hsl(150, 55%, 45%); }  /* palm ~90deg, fingers up */
+    #thing[data-pose="fingersCam"] { --pose: hsl(30, 80%, 55%); }   /* outside of fingers to camera */
+    #thing[data-pose="palmCam"]    { --pose: hsl(210, 60%, 55%); }  /* palm to camera */
+
+    /* Each face: solid colour, with the drawing canvas on top */
+    .side {
+      position: absolute;
+      inset: 0;
+      background: var(--face);
+    }
+
+    /* Edge glow in the pose colour, drawn above the canvas so drawing can't cover it */
+    .side::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      box-shadow: inset 0 0 0 6px var(--pose);
+      pointer-events: none;
+      transition: box-shadow 0.2s;
+    }
+
+    /* Drawing surface on each face */
+    .side canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: auto;   /* lets the face receive mouse/pen/touch */
+      touch-action: none;     /* no page scrolling while drawing on touch screens */
+      cursor: crosshair;
+    }
+
+    /* Rest pose = palm to camera, fingers up:
+       front is the palm side, top is the fingertip side. */
+    .side.front  { --face: hsl(215, 60%, 72%); transform: translateZ(calc(var(--size) / 2)); }
+    .side.back   { --face: hsl(140, 45%, 68%); transform: rotateY(180deg) translateZ(calc(var(--size) / 2)); }
+    .side.right  { --face: hsl(5, 65%, 74%);   transform: rotateY(90deg) translateZ(calc(var(--size) / 2)); }
+    .side.left   { --face: hsl(28, 85%, 72%);  transform: rotateY(-90deg) translateZ(calc(var(--size) / 2)); }
+    .side.top    { --face: hsl(0, 0%, 94%);    transform: rotateX(90deg) translateZ(calc(var(--size) / 2)); }
+    .side.bottom { --face: hsl(52, 90%, 72%);  transform: rotateX(-90deg) translateZ(calc(var(--size) / 2)); }
+  </style>
+  <section>
+
+    <h1>Rubix</h1> <!--Rubik's cube inspo-->
+
+    <div class="scene">
+      <div id="thing">
+        <div class="side front"><canvas></canvas></div>
+        <div class="side back"><canvas></canvas></div>
+        <div class="side right"><canvas></canvas></div>
+        <div class="side left"><canvas></canvas></div>
+        <div class="side top"><canvas></canvas></div>
+        <div class="side bottom"><canvas></canvas></div>
+      </div>
+    </div>
+
+    <pre id="readout"></pre>
+    <video id="preview" playsinline muted></video>
+
+    <div id="start">
+      <p><strong>This sketch uses your webcam to track your hand.</strong></p>
+      <p>Make a C shape with your hand, as if holding the cube, to grab it and turn it. Open your hand to let go. You can draw on the faces with the mouse, and double-click a face to clear it.</p>
+      <button id="btnStart" type="button">Start camera</button>
+      <p class="small">The video stays on your device: hand tracking runs in your browser and nothing is uploaded or saved.</p>
+      <button id="btnSkip" type="button">Just draw (no camera)</button>
+      <p id="startError" class="small"></p>
+    </div>
+
+    <!-- Hand tracking + drawing both live in script.js, the camera in camera.js -->
+    <script type="module" src="script.js"></script>
+  </section>
+</body>
+
+</html>

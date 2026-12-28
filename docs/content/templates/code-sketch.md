@@ -10,6 +10,10 @@
 | `folder` | `codescape/[id]/` | the sketch's own folder, must contain index.html |
 | `code` | [ ... ] | optional: link to the code on GitHub |
 
+## Several sketches as one topic?
+
+List each under `parts` with its own `title`, `how` and `folder` (they're stacked top to bottom), and leave the main `folder`, `code` and `how` empty. See Blind Nuance in content/sketches.js.
+
 ## `how`
 
 <!-- One line: how to interact. "Click the socks to sort them" -->
