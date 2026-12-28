@@ -185,13 +185,21 @@
   grid-column: span 3;
 }
 
-/* 1 photo fills the space, 3 photos make one big and two small */
+/* 1 photo fills the space. 3 photos: a big one, a tall one and a small strip */
 .collage[data-count="1"] img {
   grid-column: 1 / -1;
 }
 
+.collage[data-count="3"] {
+  min-height: 370px;
+  grid-template: 3.3fr 1fr / 1.75fr 1fr;
+}
+
+.collage[data-count="3"] img {
+  grid-column: auto;
+}
+
 .collage[data-count="3"] img:first-child {
-  grid-column: span 4;
   grid-row: span 2;
 }
 
@@ -241,7 +249,7 @@
 }
 
 /* no room for three columns: the text and collage go under the slider */
-@media (max-width: 1050px) {
+@media (max-width: 1150px) {
   .before-after {
     grid-template-columns: 350px 1fr;
   }
@@ -253,6 +261,12 @@
   }
   .collage {
     min-height: 340px;
+  }
+  .collage[data-count="3"] {
+    flex: none;
+    min-height: 0;
+    max-width: 600px;
+    aspect-ratio: 7 / 5;
   }
 }
 

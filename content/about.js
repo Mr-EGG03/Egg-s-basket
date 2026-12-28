@@ -41,6 +41,8 @@ const hobbyStory = {
   text: `Your text goes here.`, // between the `backticks` you can write several lines
   images: [
     // [image path, alt text], best with 3 to 6 photos
-    ["", ""],
+    ["images/hobby/collage-shoulder.webp", "Space Marine on a paint palette, with a black wolf's head painted on a white shoulder pad"],
+    ["images/hobby/collage-finished.webp", "The finished Space Marine with a raised chainsword, red pistol and red and yellow shoulder pad"],
+    ["images/hobby/collage-battlefield.webp", "The Space Marine behind a barricade on a red battlefield"],
   ],
 };
