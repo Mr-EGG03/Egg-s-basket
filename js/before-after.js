@@ -10,8 +10,6 @@ beforeImg.alt = beforeAfter.beforeAlt || "Before";
 const afterImg = document.getElementById("ba-after-img");
 afterImg.src = beforeAfter.after;
 afterImg.alt = beforeAfter.afterAlt || "After";
-setText("ba-title", beforeAfter.title);
-setText("ba-text", beforeAfter.text);
 
 let position = 50;
 let dragging = false;

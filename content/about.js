@@ -27,18 +27,16 @@ and what you're looking for next.`,
 
 // Before & after slider in the hobby section: two photos from the same angle
 const beforeAfter = {
-  title: "Before & after",
-  text: "Drag the line to compare the first shading with the finished model.",
   before: "images/hobby/before.webp",
   beforeAlt: "Before: Space Marine miniature with a raised chainsword, in plain grey undercoat and first shading", // describe each photo
   after: "images/hobby/after.webp",
   afterAlt: "After: The same Space Marine finished in blue-grey armour with a red and yellow shoulder, weathered legs and a gravel base",
 };
 
-// The space to the right of the slider: a block of text with a photo collage under it
+// The story around the slider: a heading on top, then the text and a photo collage to the right
 const hobbyStory = {
-  title: "Your heading here",
-  text: `Your text goes here.`, // between the `backticks` you can write several lines
+  title: "A lone Space Wolf",
+  text: `August 2025's free mini of the month at the Warhammer store was this Space Wolf model, and I treated it as a test to see how I would paint this faction, going as far as hand painting a wolf insignia on the shoulder. It was even my first mini to reach the tabletop finished, but that's another story.`, // between the `backticks` you can write several lines
   images: [
     // [image path, alt text], best with 3 to 6 photos
     ["images/hobby/collage-finished.webp", "The finished Space Marine with a raised chainsword, red pistol and red and yellow shoulder pad"],

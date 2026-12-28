@@ -37,7 +37,7 @@ about.contact
     contact.appendChild(li);
   });
 
-// the text and photo collage to the right of the before & after slider
+// the heading, text and photo collage around the before & after slider
 setText("story-title", hobbyStory.title);
 setText("story-text", hobbyStory.text);
 const collage = document.getElementById("collage");
