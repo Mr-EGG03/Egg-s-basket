@@ -39,19 +39,17 @@ Replace `cv/CV.pdf` with your CV. **Ready?** [ no ]
 
 | Field | Value |
 | --- | --- |
-| `title` | Beginning and end |
-| `text` | Drag the line to compare the early shading with the finished look of this Space Marine, painted in Space Wolves colours. |
 | `before` | `images/hobby/before.webp` (cropped from old `SM-before.JPG`) |
 | `beforeAlt` | Before: Space Marine miniature with a raised chainsword, in plain grey undercoat and first shading |
 | `after` | `images/hobby/after.webp` (old `SM-After2.JPG`, cropped and turned to line up with before) |
 | `afterAlt` | After: The same Space Marine finished in blue-grey armour with a red and yellow shoulder, weathered legs and a gravel base |
 
-## `hobbyStory` (text and collage to the right of the slider)
+## `hobbyStory` (heading, text and collage around the slider)
 
 | Field | Value |
 | --- | --- |
-| `title` | [ ... ] |
-| `text` | [ ... ] |
-| `images` | [ image path + alt text, best with 3 to 6 photos ] |
+| `title` | A lone Space Wolf |
+| `text` | August 2025's free mini of the month at the Warhammer store was this Space Wolf model, and I treated it as a test to see how I would paint this faction, going as far as hand painting a wolf insignia on the shoulder. It was even my first mini to reach the tabletop finished, but that's another story. |
+| `images` | 3 photos: `images/hobby/collage-*.webp` |
 
 Unused old photos that could become a hobby project later: `community-T1.JPG` (sharing the hobby at Warhammer stores), `Me&Dad.jpg`, `Me&Dad-Minis.jpg`, `MeHobby.jpg`.

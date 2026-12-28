@@ -135,33 +135,26 @@
 .before-after {
   display: grid;
   grid-template-columns: 350px 200px 1fr;
-  gap: 40px;
+  gap: 16px 40px;
   margin: 32px 0 48px;
 }
 
-.ba-caption h3,
-.hobby-story h3 {
-  margin: 0 0 6px;
-  font-size: 1.4rem;
+/* one heading for the slider, the text and the collage */
+.story-title {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 1.8rem;
 }
 
-.ba-caption p,
-.hobby-story p {
+.story-text {
   margin: 0;
   white-space: pre-line;
 }
 
-/* text with a photo collage under it, as tall as the slider */
-.hobby-story {
-  display: flex;
-  flex-direction: column;
-}
-
+/* photo collage, as tall as the slider */
 .collage {
-  flex: 1;
-  min-height: 260px;
+  min-height: 400px;
   contain: size; /* the photos fit the space instead of stretching it */
-  margin-top: 16px;
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   grid-auto-rows: minmax(0, 1fr);
@@ -185,13 +178,20 @@
   grid-column: span 3;
 }
 
-/* 1 photo fills the space, 3 photos make one big and two small */
+/* 1 photo fills the space. 3 photos: a tall one, a square one and a small strip */
 .collage[data-count="1"] img {
   grid-column: 1 / -1;
 }
 
+.collage[data-count="3"] {
+  grid-template: 2.4fr 1fr / 9fr 10fr;
+}
+
+.collage[data-count="3"] img {
+  grid-column: auto;
+}
+
 .collage[data-count="3"] img:first-child {
-  grid-column: span 4;
   grid-row: span 2;
 }
 
@@ -240,19 +240,20 @@
   pointer-events: none;
 }
 
-/* no room for three columns: the text and collage go under the slider */
-@media (max-width: 1050px) {
+/* no room for three columns: the collage goes under the slider */
+@media (max-width: 1150px) {
   .before-after {
     grid-template-columns: 350px 1fr;
-  }
-  .ba-caption {
-    max-width: 240px;
-  }
-  .hobby-story {
-    grid-column: 1 / -1;
+    row-gap: 24px;
   }
   .collage {
+    grid-column: 1 / -1;
     min-height: 340px;
+  }
+  .collage[data-count="3"] {
+    min-height: 0;
+    max-width: 600px;
+    aspect-ratio: 7 / 5;
   }
 }
 

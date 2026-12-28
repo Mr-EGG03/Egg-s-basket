@@ -42,14 +42,12 @@ Replace `cv/CV.pdf` with your CV and keep the name. **Ready?** [ yes / no ]
 
 | Field | Value |
 | --- | --- |
-| `title` | [ ... ] |
-| `text` | [ ... ] |
 | `before` | [ image path ] |
 | `beforeAlt` | [ ... ] |
 | `after` | [ image path ] |
 | `afterAlt` | [ ... ] |
 
-## `hobbyStory` (text and collage to the right of the slider)
+## `hobbyStory` (heading, text and collage around the slider)
 
 | Field | Value |
 | --- | --- |
