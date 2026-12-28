@@ -1,18 +1,17 @@
-# Sketch: Blind Nuance (two parts)
+# Sketch: Blind Nuance
 
-<!-- Filled in from Egg's notes. It's on the site already (content/sketches.js), shown as one topic with two stacked players. -->
+<!-- Filled in from Egg's notes. It's on the site already (content/sketches.js), shown as one player with both iterations: stacked in the preview, side by side in fullscreen. -->
 
 | Field | Value |
 | --- | --- |
 | `id` | blind-nuance |
 | `title` | Blind Nuance |
 | `year` | 2026 |
-| `parts` | Iteration 3: Movement (`codescape/blind-nuance/movement/`), Iteration 5: Exposure (`codescape/blind-nuance/exposure/`) |
+| `folder` | `codescape/blind-nuance/` (a wrapper page showing `movement/` and `exposure/` together and passing every key to both) |
 
-## `how` (per part)
+## `how`
 
-- **Movement:** Click the sketch first. Hold B to pull the blinds closed; let go and they slowly open again. Tap B to freeze them where they are.
-- **Exposure:** Click the sketch first. Hold I to close the iris; let go and it slowly opens again. Tap I to lock it.
+Click the sketch first. Top (Iteration 3, Movement): hold B to pull the blinds closed, let go and they slowly open, tap B to freeze them. Bottom (Iteration 5, Exposure): hold I to close the iris, let go and it opens, tap I to lock it. Fullscreen puts them side by side.
 
 ## `text`
 
@@ -26,10 +25,11 @@ The bottom sketch came near the end of the exploration and almost came back roun
 
 - The sketches imported the ixfx library from `/ixfx/`, which isn't on the site. They only use `clamp` and `interpolate`, so `codescape/blind-nuance/ixfx/` has small stand-ins with the same behaviour, and the import maps point there. The sketch code itself is unchanged.
 - In Movement, the two bars (60vw each plus a 5em margin) are wider than the window, so their outer edges are cut off. This is the same in the original at any screen size. Optional fix: `width: 40vw` on `.bar`.
-- Iterations 1, 2 and 4 could be added as more parts later, or the whole exploration could become a Gallery case study.
+- Iterations 1, 2 and 4 could be added to the wrapper later, or the whole exploration could become a Gallery case study.
 
 ## Checks
 
 - [x] Both load in the player with no errors
 - [x] B grows the blinds, I closes the iris (tested)
-- [x] Restart resets each one separately
+- [x] B and I work at the same time in one player
+- [x] Fullscreen switches to side by side, and back to stacked on exit

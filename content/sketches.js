@@ -32,26 +32,14 @@ const sketches = [
     id: "blind-nuance",
     title: "Blind Nuance",
     year: "2026",
-    how: "",
+    how: "Click the sketch first. Top (Iteration 3, Movement): hold B to pull the blinds closed, let go and they slowly open, tap B to freeze them. Bottom (Iteration 5, Exposure): hold I to close the iris, let go and it opens, tap I to lock it. Fullscreen puts them side by side.",
     text: `Our first assignment of the new term was to explore the nuance that can be found in a single key on the keyboard. These are two results from our iterative exploration. Our real-world starting point was the roller blinds in our classroom, which we then abstracted.
 
 The top sketch imitates closing the blinds and the effect it has on the room, while slowly becoming more abstract. Working in the abstract is very challenging for me, but still fascinating.
 
 The bottom sketch came near the end of the exploration and almost came back round to the real world, with the visual language of a camera iris. It also folds in the idea that the environment changes over time, so your nuanced desire might too: the background colour changes every 10 seconds, leaving you to decide whether to match it or stay distinctly different.`,
-    parts: [
-      {
-        title: "Iteration 3: Movement",
-        how: "Click the sketch first. Hold B to pull the blinds closed; let go and they slowly open again. Tap B to freeze them where they are.",
-        folder: "codescape/blind-nuance/movement/",
-        code: "",
-      },
-      {
-        title: "Iteration 5: Exposure",
-        how: "Click the sketch first. Hold I to close the iris; let go and it slowly opens again. Tap I to lock it.",
-        folder: "codescape/blind-nuance/exposure/",
-        code: "",
-      },
-    ],
+    folder: "codescape/blind-nuance/",
+    code: "",
   },
   {
     id: "periscope-down",

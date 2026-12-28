@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blind Nuance</title>
+  <!--
+    Shows both iterations at once: stacked in the Code scape preview,
+    side by side in fullscreen (or when this page is opened on its own).
+    Every key press is passed on to both sketches, so B drives Movement
+    and I drives Exposure at the same time.
+  -->
+  <style>
+    html,
+    body {
+      margin: 0;
+      height: 100%;
+      background: #222;
+    }
+
+    #both {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      height: 100%;
+    }
+
+    #both.side-by-side {
+      flex-direction: row;
+    }
+
+    #both iframe {
+      flex: 1;
+      min-width: 0;
+      min-height: 0;
+      border: none;
+      display: block;
+      /* clicks land on this page, so it keeps the keyboard focus */
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="both">
+    <iframe src="movement/" title="Iteration 3: Movement (B key)"></iframe>
+    <iframe src="exposure/" title="Iteration 5: Exposure (I key)"></iframe>
+  </div>
+
+  <script>
+    const both = document.getElementById("both");
+    const frames = [...both.querySelectorAll("iframe")];
+
+    // pass every key press on to both sketches
+    for (const type of ["keydown", "keyup"]) {
+      document.addEventListener(type, (event) => {
+        for (const frame of frames) {
+          frame.contentDocument?.dispatchEvent(
+            new KeyboardEvent(type, { key: event.key, code: event.code, repeat: event.repeat })
+          );
+        }
+      });
+    }
+
+    // side by side in fullscreen, or when opened on its own; stacked in the preview
+    function layout() {
+      let inPreview = false;
+      try {
+        inPreview = window.parent !== window && !window.parent.document.fullscreenElement;
+      } catch (e) {}
+      both.classList.toggle("side-by-side", !inPreview);
+      // the sketches size themselves on resize, so tell them
+      for (const frame of frames) frame.contentWindow?.dispatchEvent(new Event("resize"));
+    }
+    layout();
+    try {
+      window.parent.document.addEventListener("fullscreenchange", layout);
+    } catch (e) {}
+  </script>
+</body>
+
+</html>
